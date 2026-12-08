@@ -25,15 +25,27 @@ export function Modal({ children, ...props }: Props) {
     const content = contentRef.current;
     if (!dialog || !content) return;
 
+    const close = () => setOpen(false);
+    const stopPropagation = (event: MouseEvent) => event.stopPropagation();
+
     if (isOpen) {
       dialog.showModal();
     } else {
       dialog.close();
     }
 
-    dialog.addEventListener("click", () => setOpen(false));
-    content.addEventListener("click", (event) => event.stopPropagation());
-  }, [isOpen]);
+    dialog.addEventListener("click", close);
+    dialog.addEventListener("cancel", close);
+    dialog.addEventListener("close", close);
+    content.addEventListener("click", stopPropagation);
+
+    return () => {
+      dialog.removeEventListener("click", close);
+      dialog.removeEventListener("cancel", close);
+      dialog.removeEventListener("close", close);
+      content.removeEventListener("click", stopPropagation);
+    };
+  }, [isOpen, setOpen]);
 
   return (
     <dialog ref={dialogRef} className={styles.modal}>

@@ -31,6 +31,8 @@ import {
   setFastLearnerSkillLevel,
   getOnFireSkillLevel,
   setOnFireSkillLevel,
+  getReincarnateSkillLevel,
+  setReincarnateSkillLevel,
   getLastPlayed,
   setLastPlayed,
   getStudiedToday,
@@ -66,6 +68,9 @@ export const FAST_LEARNER_SKILL_MAX_LEVEL = 50;
 export const ON_FIRE_SKILL_MAX_LEVEL = 50;
 export const ON_FIRE_BASE_XP_PER_UPGRADE = 100;
 export const ON_FIRE_STREAK_THRESHOLD = 7;
+export const REINCARNATE_REQUIRED_LEVEL = 100;
+export const REINCARNATE_SKILL_MAX_LEVEL = 5;
+export const REINCARNATE_SKILL_POINTS_PER_UPGRADE = 10;
 
 const MONSTER_UPDATE_CMD = "mon-up",
   INIT_CMD = "init",
@@ -192,6 +197,7 @@ export async function getPlayer(): Promise<Player> {
       criticalHit: getCriticalHitSkillLevel(),
       fastLearner: getFastLearnerSkillLevel(),
       onFire: getOnFireSkillLevel(),
+      reincarnate: getReincarnateSkillLevel(),
     },
     streak,
     studiedToday,
@@ -253,7 +259,22 @@ export async function upgradeSkill(
 ): Promise<boolean> {
   const skillPoints = getSkillPoints();
   if (skillPoints < 1) return false;
-  const nextSkillPoints = skillPoints - 1;
+
+  const reincarnateSkill = getReincarnateSkillLevel();
+  const reincarnating = skill === "reincarnate";
+  if (reincarnating) {
+    if (
+      getLevel() < REINCARNATE_REQUIRED_LEVEL ||
+      reincarnateSkill >= REINCARNATE_SKILL_MAX_LEVEL
+    ) {
+      return false;
+    }
+  }
+
+  const nextReincarnateSkill = reincarnateSkill + (reincarnating ? 1 : 0);
+  const nextSkillPoints = reincarnating
+    ? 1 + nextReincarnateSkill * REINCARNATE_SKILL_POINTS_PER_UPGRADE
+    : skillPoints - 1;
   const motivatedSkill = getMotivatedSkillLevel();
   const maxEnergySkill = getMaxEnergySkillLevel();
   const berserkerSkill = getBerserkerSkillLevel();
@@ -262,6 +283,8 @@ export async function upgradeSkill(
   const criticalHitSkill = getCriticalHitSkillLevel();
   const fastLearnerSkill = getFastLearnerSkillLevel();
   const onFireSkill = getOnFireSkillLevel();
+  const nextSkillLevel = (currentLevel: number, skillId: keyof PlayerSkills) =>
+    reincarnating ? 0 : skill === skillId ? currentLevel + 1 : currentLevel;
 
   const uid = window.webxdc.selfAddr;
   window.webxdc.sendUpdate(
@@ -271,17 +294,15 @@ export async function upgradeSkill(
         cmd: SKILL_UP_CMD,
         skill,
         skillPoints: nextSkillPoints,
-        motivated: skill === "motivated" ? motivatedSkill + 1 : motivatedSkill,
-        maxEnergy: skill === "maxEnergy" ? maxEnergySkill + 1 : maxEnergySkill,
-        berserker: skill === "berserker" ? berserkerSkill + 1 : berserkerSkill,
-        goldenTouch:
-          skill === "goldenTouch" ? goldenTouchSkill + 1 : goldenTouchSkill,
-        lifeSteal: skill === "lifeSteal" ? lifeStealSkill + 1 : lifeStealSkill,
-        criticalHit:
-          skill === "criticalHit" ? criticalHitSkill + 1 : criticalHitSkill,
-        fastLearner:
-          skill === "fastLearner" ? fastLearnerSkill + 1 : fastLearnerSkill,
-        onFire: skill === "onFire" ? onFireSkill + 1 : onFireSkill,
+        motivated: nextSkillLevel(motivatedSkill, "motivated"),
+        maxEnergy: nextSkillLevel(maxEnergySkill, "maxEnergy"),
+        berserker: nextSkillLevel(berserkerSkill, "berserker"),
+        goldenTouch: nextSkillLevel(goldenTouchSkill, "goldenTouch"),
+        lifeSteal: nextSkillLevel(lifeStealSkill, "lifeSteal"),
+        criticalHit: nextSkillLevel(criticalHitSkill, "criticalHit"),
+        fastLearner: nextSkillLevel(fastLearnerSkill, "fastLearner"),
+        onFire: nextSkillLevel(onFireSkill, "onFire"),
+        reincarnate: nextReincarnateSkill,
       },
     },
     "",
@@ -582,6 +603,11 @@ async function processUpdate(update: ReceivedStatusUpdate<Payload>) {
         setCriticalHitSkillLevel(payload.criticalHit);
         setFastLearnerSkillLevel(payload.fastLearner);
         setOnFireSkillLevel(payload.onFire);
+        setReincarnateSkillLevel(payload.reincarnate || 0);
+        if (payload.skill === "reincarnate") {
+          setLevel(1);
+          setXp(0);
+        }
         if (setPlayerState) setPlayerState(await getPlayer());
         break;
       }

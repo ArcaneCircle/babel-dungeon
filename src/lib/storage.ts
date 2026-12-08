@@ -42,6 +42,7 @@ export async function exportBackup(): Promise<Backup> {
     criticalHitSkill: localStorage.criticalHitSkill,
     fastLearnerSkill: localStorage.fastLearnerSkill,
     onFireSkill: localStorage.onFireSkill,
+    reincarnateSkill: localStorage.reincarnateSkill,
     // UI settings
     sfx: localStorage.sfx,
     tts: localStorage.tts,
@@ -91,6 +92,7 @@ export async function importBackup(backup: Backup) {
   localStorage.criticalHitSkill = backup.criticalHitSkill || "0";
   localStorage.fastLearnerSkill = backup.fastLearnerSkill || "0";
   localStorage.onFireSkill = backup.onFireSkill || "0";
+  localStorage.reincarnateSkill = backup.reincarnateSkill || "0";
   // UI settings
   localStorage.sfx = backup.sfx || "";
   localStorage.tts = backup.tts || "";
@@ -276,6 +278,14 @@ export function getOnFireSkillLevel(): number {
 
 export function setOnFireSkillLevel(level: number) {
   localStorage.onFireSkill = level.toString();
+}
+
+export function getReincarnateSkillLevel(): number {
+  return parseInt(localStorage.reincarnateSkill || "0");
+}
+
+export function setReincarnateSkillLevel(level: number) {
+  localStorage.reincarnateSkill = level.toString();
 }
 
 export function getStudiedToday(): number {

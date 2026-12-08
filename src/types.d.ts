@@ -44,6 +44,7 @@ declare type Payload = { uid: string } & (
       criticalHit: number;
       fastLearner: number;
       onFire: number;
+      reincarnate: number;
     }
 );
 
@@ -98,6 +99,7 @@ declare interface PlayerSkills {
   criticalHit: number;
   fastLearner: number;
   onFire: number;
+  reincarnate: number;
 }
 
 declare interface SkillEffectGain {
@@ -133,6 +135,7 @@ declare interface Backup {
   criticalHitSkill: string;
   fastLearnerSkill: string;
   onFireSkill: string;
+  reincarnateSkill: string;
   sfx: string;
   tts: string;
   pixelFont: string;
