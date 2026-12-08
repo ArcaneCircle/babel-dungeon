@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo, useCallback } from "react";
+import { useState, useEffect, useMemo, useCallback, useRef } from "react";
 import PixelThumbsupSolid from "~icons/pixel/thumbsup-solid";
 import PixelThumbsdownSolid from "~icons/pixel/thumbsdown-solid";
 import PixelCrownSolid from "~icons/pixel/crown-solid";
@@ -48,6 +48,8 @@ const statusBarStyle = {
   zIndex: 1,
 };
 
+const REVEAL_ANSWER_DELAY_MS = 500;
+
 type FloatingSkillEffect = SkillEffectGain & {
   id: number;
 };
@@ -85,9 +87,13 @@ function Quiz({
   monster,
 }: Props & { monster: Monster }) {
   const [show, setShow] = useState(false);
+  const [answersLocked, setAnswersLocked] = useState(false);
   const [processing, setProcessing] = useState(false);
   const [modal, setModal] = useState(null as ModalPayload | null);
   const [skillEffects, setSkillEffects] = useState([] as FloatingSkillEffect[]);
+  const answerUnlockTimeout = useRef<ReturnType<typeof setTimeout> | null>(
+    null,
+  );
 
   const defaultMode =
     session.mode === "easy" ||
@@ -103,6 +109,15 @@ function Quiz({
       tts(sentence);
     }
   }, [monster, showingResults]);
+
+  useEffect(
+    () => () => {
+      if (answerUnlockTimeout.current) {
+        clearTimeout(answerUnlockTimeout.current);
+      }
+    },
+    [],
+  );
 
   const onSkillEffectDone = useCallback(
     (id: number) =>
@@ -154,6 +169,14 @@ function Quiz({
     } else if (sfxEnabled) {
       clickSfx.play();
     }
+    setAnswersLocked(true);
+    if (answerUnlockTimeout.current) {
+      clearTimeout(answerUnlockTimeout.current);
+    }
+    answerUnlockTimeout.current = setTimeout(() => {
+      setAnswersLocked(false);
+      answerUnlockTimeout.current = null;
+    }, REVEAL_ANSWER_DELAY_MS);
     setShow(true);
   }, [monster.id, ttsEnabled, sfxEnabled, defaultMode]);
 
@@ -206,6 +229,7 @@ function Quiz({
   );
 
   const pendingCount = session.failed.length + session.pending.length;
+  const answersDisabled = processing || answersLocked;
 
   return (
     <>
@@ -303,21 +327,21 @@ function Quiz({
                     <button
                       style={{ ...baseBtn, background: RED }}
                       onClick={onFailed}
-                      disabled={processing}
+                      disabled={answersDisabled}
                     >
                       <PixelThumbsdownSolid />
                     </button>
                     <button
                       style={{ ...baseBtn, background: GOLDEN }}
                       onClick={onMastered}
-                      disabled={processing}
+                      disabled={answersDisabled}
                     >
                       <PixelCrownSolid />
                     </button>
                     <button
                       style={{ ...baseBtn, background: MAIN_COLOR }}
                       onClick={onCorrect}
-                      disabled={processing}
+                      disabled={answersDisabled}
                     >
                       <PixelThumbsupSolid />
                     </button>
