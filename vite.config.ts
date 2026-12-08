@@ -22,7 +22,7 @@ function getVersion(): string {
 export default defineConfig({
   plugins: [
     preact(),
-    buildXDC(),
+    buildXDC({ outFileName: `BabelDungeon-${getVersion()}.xdc` }),
     eruda(),
     mockWebxdc(),
     Icons({
