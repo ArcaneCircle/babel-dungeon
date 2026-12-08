@@ -56,16 +56,6 @@ export async function importBackup(backup: Backup) {
     return;
   }
 
-  if (backup.version < 5) {
-    backup.energy = (parseInt(backup.energy) * 10).toString();
-    if (backup.session) {
-      const session = JSON.parse(backup.session);
-      session.energyGained = 0;
-      session.onFireXp = 0;
-      backup.session = JSON.stringify(session);
-    }
-  }
-
   await initializeSentences(backup.learningLanguage);
   localStorage.learningLanguage = backup.learningLanguage;
   if (backup.vol === VOLUME) {
@@ -107,9 +97,7 @@ function isAvailableLanguage(lang: string): boolean {
 
 export function isValidBackup(backup: Backup): boolean {
   return (
-    isAvailableLanguage(backup.learningLanguage) &&
-    backup.version <= VERSION &&
-    backup.version > 2
+    isAvailableLanguage(backup.learningLanguage) && backup.version <= VERSION
   );
 }
 
