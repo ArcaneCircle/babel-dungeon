@@ -66,6 +66,47 @@ export default function GameSession({
   session,
   player,
 }: Props) {
+  useEffect(() => {
+    if (!("wakeLock" in navigator)) return;
+
+    let wakeLock: WakeLockSentinel | null = null;
+    let requestPending = false;
+    let disposed = false;
+
+    const requestWakeLock = async () => {
+      if (document.hidden || requestPending || wakeLock?.released === false) {
+        return;
+      }
+
+      requestPending = true;
+      try {
+        const lock = await navigator.wakeLock.request("screen");
+        if (disposed) {
+          await lock.release();
+          return;
+        }
+        wakeLock = lock;
+      } catch {
+        // Wake Lock is optional; ignore unsupported or denied requests.
+      } finally {
+        requestPending = false;
+      }
+    };
+
+    const onVisibilityChange = () => {
+      if (!document.hidden) void requestWakeLock();
+    };
+
+    void requestWakeLock();
+    document.addEventListener("visibilitychange", onVisibilityChange);
+
+    return () => {
+      disposed = true;
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+      if (wakeLock) void wakeLock.release().catch(() => {});
+    };
+  }, []);
+
   const monster =
     session.pending[0] ||
     session.failed[0] ||
