@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useRef } from "react";
 import PixelRefreshSolid from "~icons/pixel/refresh-solid";
 
 import { clickSfx } from "~/lib/sounds";
@@ -20,12 +20,22 @@ const switchBtnStyle = {
   marginTop: "0.3em",
 };
 
-export default function Meanings({ meanings }: { meanings: string[] }) {
+export default function Meanings({
+  meanings,
+  onChange,
+}: {
+  meanings: string[];
+  onChange?: (index: number) => void;
+}) {
   const [index, setIndex] = useState(0);
+  const indexRef = useRef(0);
   const count = meanings.length;
   const onSwitch = () => {
     if (getSFXEnabled()) clickSfx.play();
-    setIndex((index) => (index + 1) % count);
+    const nextIndex = (indexRef.current + 1) % count;
+    indexRef.current = nextIndex;
+    setIndex(nextIndex);
+    onChange?.(nextIndex);
   };
   const fontSize = meanings[index].length > 80 ? "0.9em" : undefined;
 

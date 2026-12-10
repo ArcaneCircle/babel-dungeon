@@ -9,6 +9,7 @@ import { _ } from "~/lib/i18n";
 import { getTTSEnabled, getSFXEnabled } from "~/lib/storage";
 import { successSfx, errorSfx, clickSfx } from "~/lib/sounds";
 import { MASTERED_STREAK, getCard, sendMonsterUpdate } from "~/lib/game";
+import { getSentencesForMeaning } from "~/lib/sentences";
 import { tts } from "~/lib/tts";
 import {
   MAIN_COLOR,
@@ -87,6 +88,7 @@ function Quiz({
   monster,
 }: Props & { monster: Monster }) {
   const [show, setShow] = useState(false);
+  const [meaningIndex, setMeaningIndex] = useState(0);
   const [answersLocked, setAnswersLocked] = useState(false);
   const [processing, setProcessing] = useState(false);
   const [modal, setModal] = useState(null as ModalPayload | null);
@@ -185,9 +187,21 @@ function Quiz({
   }, [defaultMode, show, sentence]);
 
   const meaningsComp = useMemo(
-    () => <Meanings key={monster.id} meanings={meanings} />,
+    () => (
+      <Meanings
+        key={monster.id}
+        meanings={meanings}
+        onChange={setMeaningIndex}
+      />
+    ),
     [monster.id],
   );
+  const reverseRevealMeanings = defaultMode
+    ? []
+    : getSentencesForMeaning(
+        meanings[meaningIndex] ?? meanings[0] ?? "",
+        sentence,
+      );
 
   const statusBarM = useMemo(
     () => <StatusBar session={session} style={statusBarStyle} />,
@@ -305,7 +319,10 @@ function Quiz({
                   {defaultMode ? (
                     meaningsComp
                   ) : (
-                    <Meanings key={monster.id} meanings={[sentence]} />
+                    <Meanings
+                      key={monster.id}
+                      meanings={reverseRevealMeanings}
+                    />
                   )}
                 </>
               )}
