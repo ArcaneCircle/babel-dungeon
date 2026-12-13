@@ -300,6 +300,7 @@ function Quiz({
             time={modal.time}
             xp={modal.xp}
             onFireXp={modal.onFireXp}
+            timeBonus={modal.timeBonus}
             accuracy={modal.accuracy}
           />
         ) : null}

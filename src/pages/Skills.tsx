@@ -26,6 +26,9 @@ import {
   REINCARNATE_REQUIRED_LEVEL,
   REINCARNATE_SKILL_MAX_LEVEL,
   REINCARNATE_SKILL_POINTS_PER_UPGRADE,
+  EARLY_BIRD_SKILL_MAX_LEVEL,
+  NIGHT_OWL_SKILL_MAX_LEVEL,
+  TIME_OF_DAY_BONUS_PERCENT_PER_UPGRADE,
 } from "~/lib/game";
 import {
   MAIN_COLOR,
@@ -136,6 +139,42 @@ export default function Skills({ player, onBack }: Props) {
           skillSummary={_("+{{x}} XP per correct answer").replace(
             "{{x}}",
             String(player.skills.fastLearner),
+          )}
+        />
+
+        <SkillCard
+          availablePoints={player.skillPoints}
+          skillId={"earlyBird"}
+          skillIcon={"/early-bird.png"}
+          skillName={_("Early Bird")}
+          skillLevel={player.skills.earlyBird}
+          skillMaxLevel={EARLY_BIRD_SKILL_MAX_LEVEL}
+          skillDescription={_(
+            "Playing from 6am to 9am gives +{{x}}% bonus experience per upgrade.",
+          ).replace("{{x}}", String(TIME_OF_DAY_BONUS_PERCENT_PER_UPGRADE))}
+          skillSummary={_("+{{x}}% bonus experience from 6am to 9am").replace(
+            "{{x}}",
+            String(
+              player.skills.earlyBird * TIME_OF_DAY_BONUS_PERCENT_PER_UPGRADE,
+            ),
+          )}
+        />
+
+        <SkillCard
+          availablePoints={player.skillPoints}
+          skillId={"nightOwl"}
+          skillIcon={"/night-owl.png"}
+          skillName={_("Night Owl")}
+          skillLevel={player.skills.nightOwl}
+          skillMaxLevel={NIGHT_OWL_SKILL_MAX_LEVEL}
+          skillDescription={_(
+            "Playing from 10pm to 1am gives +{{x}}% bonus experience per upgrade.",
+          ).replace("{{x}}", String(TIME_OF_DAY_BONUS_PERCENT_PER_UPGRADE))}
+          skillSummary={_("+{{x}}% bonus experience from 10pm to 1am").replace(
+            "{{x}}",
+            String(
+              player.skills.nightOwl * TIME_OF_DAY_BONUS_PERCENT_PER_UPGRADE,
+            ),
           )}
         />
 

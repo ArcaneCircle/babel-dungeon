@@ -33,6 +33,10 @@ import {
   setOnFireSkillLevel,
   getReincarnateSkillLevel,
   setReincarnateSkillLevel,
+  getEarlyBirdSkillLevel,
+  setEarlyBirdSkillLevel,
+  getNightOwlSkillLevel,
+  setNightOwlSkillLevel,
   getLastPlayed,
   setLastPlayed,
   getStudiedToday,
@@ -71,6 +75,13 @@ export const ON_FIRE_STREAK_THRESHOLD = 7;
 export const REINCARNATE_REQUIRED_LEVEL = 100;
 export const REINCARNATE_SKILL_MAX_LEVEL = 5;
 export const REINCARNATE_SKILL_POINTS_PER_UPGRADE = 10;
+export const EARLY_BIRD_SKILL_MAX_LEVEL = 20;
+export const NIGHT_OWL_SKILL_MAX_LEVEL = 20;
+export const TIME_OF_DAY_BONUS_PERCENT_PER_UPGRADE = 5;
+export const EARLY_BIRD_START_HOUR = 6;
+export const EARLY_BIRD_END_HOUR = 9;
+export const NIGHT_OWL_START_HOUR = 22;
+export const NIGHT_OWL_END_HOUR = 1;
 
 const MONSTER_UPDATE_CMD = "mon-up",
   INIT_CMD = "init",
@@ -198,6 +209,8 @@ export async function getPlayer(): Promise<Player> {
       fastLearner: getFastLearnerSkillLevel(),
       onFire: getOnFireSkillLevel(),
       reincarnate: getReincarnateSkillLevel(),
+      earlyBird: getEarlyBirdSkillLevel(),
+      nightOwl: getNightOwlSkillLevel(),
     },
     streak,
     studiedToday,
@@ -283,6 +296,8 @@ export async function upgradeSkill(
   const criticalHitSkill = getCriticalHitSkillLevel();
   const fastLearnerSkill = getFastLearnerSkillLevel();
   const onFireSkill = getOnFireSkillLevel();
+  const earlyBirdSkill = getEarlyBirdSkillLevel();
+  const nightOwlSkill = getNightOwlSkillLevel();
   const nextSkillLevel = (currentLevel: number, skillId: keyof PlayerSkills) =>
     reincarnating ? 0 : skill === skillId ? currentLevel + 1 : currentLevel;
 
@@ -303,6 +318,8 @@ export async function upgradeSkill(
         fastLearner: nextSkillLevel(fastLearnerSkill, "fastLearner"),
         onFire: nextSkillLevel(onFireSkill, "onFire"),
         reincarnate: nextReincarnateSkill,
+        earlyBird: nextSkillLevel(earlyBirdSkill, "earlyBird"),
+        nightOwl: nextSkillLevel(nightOwlSkill, "nightOwl"),
       },
     },
     "",
@@ -310,18 +327,42 @@ export async function upgradeSkill(
   return true;
 }
 
+function getTimeOfDayBonus(baseXp: number, date: Date): TimeOfDayBonus | null {
+  const hour = date.getHours();
+  let skill: TimeOfDaySkill;
+
+  if (hour >= EARLY_BIRD_START_HOUR && hour < EARLY_BIRD_END_HOUR) {
+    skill = "earlyBird";
+  } else if (hour >= NIGHT_OWL_START_HOUR || hour < NIGHT_OWL_END_HOUR) {
+    skill = "nightOwl";
+  } else {
+    return null;
+  }
+
+  const skillLevel =
+    skill === "earlyBird" ? getEarlyBirdSkillLevel() : getNightOwlSkillLevel();
+  if (!skillLevel) return null;
+
+  const xp = Math.round(
+    (baseXp * skillLevel * TIME_OF_DAY_BONUS_PERCENT_PER_UPGRADE) / 100,
+  );
+  return xp > 0 ? { skill, xp } : null;
+}
+
 function getResultsModal(
   session: Session,
   endTime: number,
   next: ModalPayload | null,
+  timeBonus: TimeOfDayBonus | null,
 ): ModalPayload {
   const total = session.correct.length;
   const correct = total - session.failedIds.length;
   return {
     type: "results",
     time: endTime - session.start,
-    xp: session.xp + session.onFireXp,
+    xp: session.xp + session.onFireXp + (timeBonus?.xp ?? 0),
     onFireXp: session.onFireXp,
+    timeBonus,
     accuracy: Math.round((correct / total) * 100),
     next,
   };
@@ -428,26 +469,34 @@ export function sendMonsterUpdate(
     pendingMonsterUpdates.length = 0;
 
     session.onFireXp = getOnFireBonusXp(session);
+    const timeBonus = getTimeOfDayBonus(session.xp + session.onFireXp, now);
+    const totalXp = session.xp + session.onFireXp + (timeBonus?.xp ?? 0);
 
     const update = {
       payload: {
         uid: window.webxdc.selfAddr,
         cmd: FINISHED_CMD,
         session,
+        timeBonus,
       },
     } as SendingStatusUpdate<Payload>;
-    const { level: newLevel } = increaseXp(session.xp + session.onFireXp);
+    const { level: newLevel } = increaseXp(totalXp);
     if (level < newLevel) {
       const rewards = getLevelUpRewards(level, newLevel);
-      modal = getResultsModal(session, monster.seen, {
-        type: "levelUp",
-        newLevel,
-        restoredEnergy: rewards.restoredEnergy,
-        skillPoints: rewards.skillPoints,
-      });
+      modal = getResultsModal(
+        session,
+        monster.seen,
+        {
+          type: "levelUp",
+          newLevel,
+          restoredEnergy: rewards.restoredEnergy,
+          skillPoints: rewards.skillPoints,
+        },
+        timeBonus,
+      );
       update.info = `${window.webxdc.selfName} reached level ${newLevel} 🎉`;
     } else {
-      modal = getResultsModal(session, monster.seen, null);
+      modal = getResultsModal(session, monster.seen, null, timeBonus);
     }
     window.webxdc.sendUpdate(update, "");
   } else {
@@ -560,7 +609,9 @@ async function processUpdate(update: ReceivedStatusUpdate<Payload>) {
         }
 
         const currentLevel = getLevel();
-        const { xp, level } = increaseXp(session.xp + session.onFireXp);
+        const totalXp =
+          session.xp + session.onFireXp + (payload.timeBonus?.xp ?? 0);
+        const { xp, level } = increaseXp(totalXp);
         if (currentLevel < level) {
           const rewards = getLevelUpRewards(currentLevel, level);
           if (rewards.restoredEnergy) setEnergy(rewards.nextEnergy, Date.now());
@@ -604,6 +655,8 @@ async function processUpdate(update: ReceivedStatusUpdate<Payload>) {
         setFastLearnerSkillLevel(payload.fastLearner);
         setOnFireSkillLevel(payload.onFire);
         setReincarnateSkillLevel(payload.reincarnate || 0);
+        setEarlyBirdSkillLevel(payload.earlyBird || 0);
+        setNightOwlSkillLevel(payload.nightOwl || 0);
         if (payload.skill === "reincarnate") {
           setLevel(1);
           setXp(0);

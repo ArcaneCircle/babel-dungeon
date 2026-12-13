@@ -17,6 +17,7 @@ declare type Payload = { uid: string } & (
   | {
       cmd: "finished";
       session: Session;
+      timeBonus?: TimeOfDayBonus | null;
     }
   | {
       cmd: "new";
@@ -45,6 +46,8 @@ declare type Payload = { uid: string } & (
       fastLearner: number;
       onFire: number;
       reincarnate: number;
+      earlyBird: number;
+      nightOwl: number;
     }
 );
 
@@ -100,6 +103,15 @@ declare interface PlayerSkills {
   fastLearner: number;
   onFire: number;
   reincarnate: number;
+  earlyBird: number;
+  nightOwl: number;
+}
+
+declare type TimeOfDaySkill = "earlyBird" | "nightOwl";
+
+declare interface TimeOfDayBonus {
+  skill: TimeOfDaySkill;
+  xp: number;
 }
 
 declare interface SkillEffectGain {
@@ -136,6 +148,8 @@ declare interface Backup {
   fastLearnerSkill: string;
   onFireSkill: string;
   reincarnateSkill: string;
+  earlyBirdSkill: string;
+  nightOwlSkill: string;
   sfx: string;
   tts: string;
   pixelFont: string;
@@ -156,6 +170,7 @@ declare type ModalPayload =
       time: number;
       xp: number;
       onFireXp: number;
+      timeBonus: TimeOfDayBonus | null;
       accuracy: number;
       next: ModalPayload | null;
     };

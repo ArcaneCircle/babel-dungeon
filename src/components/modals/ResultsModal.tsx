@@ -13,6 +13,7 @@ type Props = {
   time: number;
   xp: number;
   onFireXp: number;
+  timeBonus?: TimeOfDayBonus | null;
   accuracy: number;
   [key: string]: any;
 };
@@ -21,6 +22,7 @@ export default function ResultsModal({
   time,
   xp,
   onFireXp,
+  timeBonus,
   accuracy,
   ...props
 }: Props) {
@@ -78,6 +80,19 @@ export default function ResultsModal({
             <span>{_("Accuracy:")}</span>
             <span style={{ color: accuracyColor }}>{accuracy}%</span>
           </div>
+
+          {timeBonus && timeBonus.xp > 0 && (
+            <div style={divStyle}>
+              <span>
+                {_(
+                  timeBonus.skill === "earlyBird" ? "Early Bird" : "Night Owl",
+                )}
+              </span>
+              <span>
+                {_("+{{x}}xp").replace("{{x}}", String(timeBonus.xp))}
+              </span>
+            </div>
+          )}
 
           <div style={divStyle}>
             <span>{_("Total XP:")}</span>

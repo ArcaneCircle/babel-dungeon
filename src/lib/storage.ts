@@ -43,6 +43,8 @@ export async function exportBackup(): Promise<Backup> {
     fastLearnerSkill: localStorage.fastLearnerSkill,
     onFireSkill: localStorage.onFireSkill,
     reincarnateSkill: localStorage.reincarnateSkill,
+    earlyBirdSkill: localStorage.earlyBirdSkill,
+    nightOwlSkill: localStorage.nightOwlSkill,
     // UI settings
     sfx: localStorage.sfx,
     tts: localStorage.tts,
@@ -83,6 +85,8 @@ export async function importBackup(backup: Backup) {
   localStorage.fastLearnerSkill = backup.fastLearnerSkill || "0";
   localStorage.onFireSkill = backup.onFireSkill || "0";
   localStorage.reincarnateSkill = backup.reincarnateSkill || "0";
+  localStorage.earlyBirdSkill = backup.earlyBirdSkill || "0";
+  localStorage.nightOwlSkill = backup.nightOwlSkill || "0";
   // UI settings
   localStorage.sfx = backup.sfx || "";
   localStorage.tts = backup.tts || "";
@@ -274,6 +278,22 @@ export function getReincarnateSkillLevel(): number {
 
 export function setReincarnateSkillLevel(level: number) {
   localStorage.reincarnateSkill = level.toString();
+}
+
+export function getEarlyBirdSkillLevel(): number {
+  return parseInt(localStorage.earlyBirdSkill || "0");
+}
+
+export function setEarlyBirdSkillLevel(level: number) {
+  localStorage.earlyBirdSkill = level.toString();
+}
+
+export function getNightOwlSkillLevel(): number {
+  return parseInt(localStorage.nightOwlSkill || "0");
+}
+
+export function setNightOwlSkillLevel(level: number) {
+  localStorage.nightOwlSkill = level.toString();
 }
 
 export function getStudiedToday(): number {
