@@ -518,7 +518,7 @@
 367473	Hast du Kopfschmerzen?	1057240	¿Te duele la cabeza?
 367503	Ich koche gerade	1249365	Ahora estoy cocinando
 367503	Ich koche gerade	1249367	En este momento estoy cocinando
-367778	Gib ihm Zeit	917557	Dale tiempo (a él)
+367778	Gib ihm Zeit	917557	♂︎ Dale tiempo
 367880	Geschichte wiederholt sich	506837	La historia se repite
 367937	Ich bin Vegetarier	399432	Soy vegetariano
 367937	Ich bin Vegetarier	1388534	Soy vegetariana
@@ -851,8 +851,8 @@
 133	Wenn ich so sein könnte…	477197	Si yo pudiese ser así…
 141	Ich bin so dick	2545	Estoy tan gordo
 141	Ich bin so dick	599583	Estoy tan gorda
-143	Ich werde ihn erschießen	2547	Voy a pegarle un tiro (a él)
-143	Ich werde ihn erschießen	1449884	Le voy a disparar (a él)
+143	Ich werde ihn erschießen	2547	♂︎ Voy a pegarle un tiro
+143	Ich werde ihn erschießen	1449884	♂︎ Le voy a disparar
 145	Ich sag's ja nur!	2549	¡Yo sólo lo digo!
 148	Das hätte ich gesagt	2552	Esto es lo que yo habría dicho
 158	Das ist immer so gewesen	2562	Así ha sido siempre
@@ -1637,7 +1637,7 @@
 342665	Ein Unfall kann jederzeit passieren	1567742	Un accidente puede ocurrir en cualquier momento
 342783	Er ähnelt seiner Mutter	935067	Él se parece a su madre
 342793	Ich bin die Arbeit leid	1476215	Estoy harto de ese trabajo
-342799	Ich schulde ihm 1000 Dollar	628121	Le debo 1.000 dólares (a él)
+342799	Ich schulde ihm 1000 Dollar	628121	♂︎ Le debo 1.000 dólares
 342800	Ein Pfund ist eine Gewichtseinheit	1165316	Una libra es una unidad de peso
 342802	Es hat einen angenehmen Geruch	1468205	Tiene un olor agradable
 342803	Ich gehe morgen zum Zahnarzt	2856513	Mañana voy al dentista
@@ -1989,7 +1989,7 @@
 351698	Er hat kein Wort gesagt	1038583	No ha dicho ni pío
 351706	Sie ist ins Ausland gegangen	526395	Ella se ha ido al extranjero
 351714	Ich habe Lust, zu verreisen	1334146	Tengo ganas de ir de viaje
-351731	Seine Tasche wurde gestern gestohlen	1070653	Ayer le robaron su bolso (a él)
+351731	Seine Tasche wurde gestern gestohlen	1070653	♂︎ Ayer le robaron su bolso
 351735	Der Mond scheint nachts	338872	La Luna brilla de noche
 351737	Ich glaube, er hat Recht	347445	Creo que él tiene razón
 351738	Er ist ein Fußballer	340310	Él es un futbolista
@@ -2372,7 +2372,7 @@
 356335	Ich liebe sie nicht mehr	2278714	Ya no la amo
 356335	Ich liebe sie nicht mehr	3540176	Ya no la quiero
 356338	Ich kann nicht mehr warten	586361	Ya no puedo esperar más
-356339	Ich glaube ihm nicht mehr	646606	Ya no le creo (a él)
+356339	Ich glaube ihm nicht mehr	646606	♂︎ Ya no le creo
 356531	Mein linker Arm ist eingeschlafen	1010966	Se me ha dormido el brazo izquierdo
 356531	Mein linker Arm ist eingeschlafen	1926114	Mi brazo izquierdo está dormido
 356545	Mir geht's gut, und dir?	560757	Estoy bien, ¿y tú?
@@ -2393,7 +2393,7 @@
 356603	Wer wird Manuels Tod rächen?	1575216	¿Quién vengará la muerte de Manuel?
 356631	Danke für deine Antwort	1367071	Gracias por tu respuesta
 356632	Er arbeitet, um zu leben	3267187	Trabaja para vivir
-356633	Danke für Ihre Geduld	878506	Le agradezco su paciencia (a usted)
+356633	Danke für Ihre Geduld	878506	👔 Le agradezco su paciencia
 356634	Ich will für immer leben	876978	Quiero vivir para siempre
 356640	Vielen Dank für deinen Brief	1983566	Muchas gracias por tu carta
 356642	Vielen Dank für die Einladung	594611	Muchas gracias por invitarme
@@ -2584,8 +2584,8 @@
 359072	Hast du meinen Fotoapparat gesehen?	1520623	¿Has visto mi cámara de fotos?
 359072	Hast du meinen Fotoapparat gesehen?	1638916	¿Has visto mi cámara?
 359098	Änder nicht deine Meinung	1732170	No cambies de opinión
-359101	Fast niemand glaubte ihm	727850	Casi nadie le creyó (a él)
-359102	Fast niemand glaubte ihr	942810	Casi nadie le creyó (a ella)
+359101	Fast niemand glaubte ihm	727850	♂︎ Casi nadie le creyó
+359102	Fast niemand glaubte ihr	942810	♀︎ Casi nadie le creyó
 359103	Ich bin nicht beschäftigt	1020402	No estoy ocupado
 359103	Ich bin nicht beschäftigt	1435609	No estoy ocupada
 359104	Er arbeitet nicht mehr hier	858295	Él ya no trabaja aquí
@@ -2594,8 +2594,8 @@
 359413	Er spricht fünf Sprachen	571778	Él habla cinco idiomas
 359414	Ein Quadrat hat vier Seiten	520515	Un cuadrado tiene cuatro lados
 359416	Ein Tag hat vierundzwanzig Stunden	1173761	Un día tiene veinticuatro horas
-359512	Ich schulde ihm 100 $	558612	Le debo cien dólares (a él)
-359513	Ich schulde ihr 100 $	9999015	Le debo cien dólares (a ella)
+359512	Ich schulde ihm 100 $	558612	♂︎ Le debo cien dólares
+359513	Ich schulde ihr 100 $	9999015	♀︎ Le debo cien dólares
 359514	Ich muss ihm helfen	1283117	Debo ayudarlo
 359516	Du musst ihr helfen	1181087	Debes ayudarla
 359516	Du musst ihr helfen	2114225	Tienes que ayudarla
@@ -2746,7 +2746,7 @@
 360832	Jeder im Dorf bewundert ihn	1827198	Todos en el pueblo lo admiran
 360837	Niemand traut ihm mehr	656078	Nadie confía más en él
 360839	Sie reist um die Welt	1841833	Ella está viajando alrededor del mundo
-360842	Ich zeigte auf ihn	1289508	Yo le apunté (a él)
+360842	Ich zeigte auf ihn	1289508	♂︎ Yo le apunté
 360873	Ich kann kein Fleisch essen	595890	No puedo comer carne
 360874	Sie hat eine gute Handschrift	1821984	Ella tiene buena letra
 360893	Glaubst du an mich?	853492	¿Me crees?
@@ -3036,7 +3036,7 @@
 364978	Wessen Buch ist das?	742193	¿De quién es este libro?
 364978	Wessen Buch ist das?	816652	¿De quién es ese libro?
 364978	Wessen Buch ist das?	6701162	¿Este libro de quién es?
-364984	Ich riet ihm, sofort zurückzukommen	615981	Le aconsejé volver en seguida (a él)
+364984	Ich riet ihm, sofort zurückzukommen	615981	♂︎ Le aconsejé volver en seguida
 364989	Was magst du an ihr?	1357686	¿Qué te gusta de ella?
 364994	Ist seine Geschichte wahr?	2082280	¿Es cierta su historia?
 365007	Wo ist die Zahnpasta?	473453	¿Dónde está la pasta de dientes?
@@ -3069,7 +3069,7 @@
 365618	Ich will diese Uhr reparieren	343817	Quiero reparar este reloj
 365618	Ich will diese Uhr reparieren	2054933	Quiero arreglar este reloj
 365625	Du kannst nicht verlieren	507454	No puedes perder
-365627	Ich bezahlte ihm 5 Dollar	802890	Le pagué cinco dólares (a él)
+365627	Ich bezahlte ihm 5 Dollar	802890	♂︎ Le pagué cinco dólares
 365628	Wer ist dieser Herr?	1676854	¿Quién es aquel caballero?
 365632	Es war ein herrlicher Anblick	962701	Era una vista espléndida
 365636	Das ist eine brillante Idee	580208	Esa es una idea brillante
@@ -3934,7 +3934,7 @@
 396517	Ich schaute mich um	3173809	Miré a mi alrededor
 396522	Auch ich liebe Kuchen	1288235	A mí también me gusta el pastel
 396523	Wann können wir essen?	1190825	¿Cuándo podemos comer?
-396525	Er mag uns nicht	750186	No le gustamos (a él)
+396525	Er mag uns nicht	750186	♂︎ No le gustamos
 396531	Sie ist glücklich, nicht wahr?	2246309	Ella es feliz, ¿verdad?
 396532	Sie spricht Englisch, oder?	1309078	Ella habla inglés, ¿no?
 396534	Offen gesagt, ich hasse ihn	1396272	Francamente hablando, lo odio
@@ -4140,7 +4140,7 @@
 402920	Er ist zu empfindlich	810011	Es demasiado sensible
 403017	Meine Muttersprache ist Japanisch	855588	Mi lengua materna es el japonés
 403038	Verstehen Sie Frau Kunze?	1180615	¿Entiendes a la Sra. Kunze?
-403049	Ja, ich verstehe Sie gut	1567635	Sí, le entiendo bien (a usted)
+403049	Ja, ich verstehe Sie gut	1567635	👔 Sí, le entiendo bien
 403052	Wo ist der Flughafen?	995172	¿Dónde está el aeropuerto?
 403064	Ja, ich verstehe. Danke schön	454589	Sí, entiendo. Gracias
 403069	Ist das der Bahnhof?	2940414	¿Es esa la estación?
@@ -4198,7 +4198,7 @@
 404197	Das Feuer ist ausgegangen	1284276	El fuego se extinguió
 404214	Yokohama ist eine schöne Hafenstadt	2349061	Yokohama es una bella ciudad porteña
 404220	Wir essen gegen Mittag Mittagessen	1698655	Almorzamos a eso del mediodía
-404221	Ich sagte ihr gute Nacht	456921	Le decía buenas noches (a ella)
+404221	Ich sagte ihr gute Nacht	456921	♀︎ Le decía buenas noches
 404287	Herr Ito unterrichtet Geschichte	764764	El Sr. Ito enseña historia
 404399	Eine Epidemie brach aus	488866	Se ha declarado una epidemia
 404638	Er sieht krank aus	1949991	Él se ve enfermo
@@ -4680,7 +4680,7 @@
 431412	Ich beschloss, Anwalt zu werden	1016038	Decidí ser abogado
 431460	Ich fand den Test schwierig	1989574	Encontré difícil la prueba
 431493	Es gab keine sichtbare Gefahr	5027662	No había ningún peligro a la vista
-431498	Frag ihn, wann er zurückkommt	541857	Pregúntale cuándo volverá (a él)
+431498	Frag ihn, wann er zurückkommt	541857	♂︎ Pregúntale cuándo volverá
 431872	Du wirst mir fehlen	1246313	Te voy a extrañar
 431872	Du wirst mir fehlen	1305255	Te echaré de menos
 431885	Wie alt ist dieser Hund?	1552562	¿Cuántos años tiene ese perro?
@@ -16680,7 +16680,7 @@
 1288874	Sie dachte, ich sei Arzt	1288872	Ella pensaba que yo fuera médico
 1288874	Sie dachte, ich sei Arzt	5027169	Pensó que era doctor
 1288874	Sie dachte, ich sei Arzt	5027170	Pensó que era médico
-1288886	Kaum jemand hat ihr geglaubt	942810	Casi nadie le creyó (a ella)
+1288886	Kaum jemand hat ihr geglaubt	942810	♀︎ Casi nadie le creyó
 1288907	Ich weiß ihre Adresse	1288906	Sé su dirección
 1288926	Reparieren Sie bitte das Auto	1288924	Por favor, arregle el coche
 1288929	Reparier bitte das Auto	1288924	Por favor, arregle el coche
@@ -56220,7 +56220,7 @@
 913923	Das neue Mädchen? Ich kenne sie nicht	462835	¿La chica nueva? No la conozco
 913986	Wenn du etwas nicht verstehst, dann frage	1418804	Si no entiendes algo, pregunta
 913990	Zwei Kinder sitzen oben auf dem Zaun	1492066	Hay dos ñiños sentados sobre la cerca
-914088	Das Wort Apfelsine kommt von "Apfel aus China"	5029985	La palabra alemana Apfelsine quiere decir "Manzana de la China" (Apfel aus China)
+914088	Das Wort Apfelsine kommt von "Apfel aus China"	5029985	La palabra alemana Apfelsine quiere decir "Manzana de la China"
 914130	Ich habe angefangen, Esperanto zu lernen	1880050	Empecé a estudiar esperanto
 914134	Die Katze war auf dem Tisch	1290448	El gato estaba sobre la mesa
 914172	Wie viel enge Freunde hast du?	2560	¿Cuántos amigos íntimos tienes?
@@ -86658,7 +86658,7 @@
 12462475	Mein Bruder hatte viele deutsche Freunde	12008478	Mi hermano tenía muchos amigos alemanes
 12463963	Die beiden Städte sind nicht weit voneinander entfernt	10281443	Las dos ciudades no están lejos entre sí
 12464910	Könntest du bitte die Fenster schließen?	12470114	¿Podrías cerrar las ventanas, por favor?
-12465675	Vierhundertsechsundfünfzig (456) ist eine dreistellige Zahl	9472086	Cuatrocientos cincuenta y seis (456) es un número de tres cifras
+12465675	Vierhundertsechsundfünfzig ist eine dreistellige Zahl	9472086	Cuatrocientos cincuenta y seis es un número de tres cifras
 12468215	Mein neues Album ist auf allen Streaming-Plattformen verfügbar	12708091	Mi nuevo álbum está disponible en todas las plataformas de streaming
 12471296	Manuel wohnt in meinem alten Haus	12469929	Manuel vive en mi antigua casa
 12472143	Manuel kennt jemanden, der dir Deutsch beibringen kann	9736896	Manuel conoce a alguien que te puede enseñar alemán
