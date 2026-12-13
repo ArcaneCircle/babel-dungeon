@@ -348,8 +348,8 @@
 352090	Sie ist unhöflich	2750049	Es maleducada
 352304	Er spricht schnell	686932	Él habla rápido
 352522	Er rächte sich	339103	Él se vengó
-352559	Wie heißt er?	9999010	¿Cómo se llama? (él)
-352559	Wie heißt er?	9999011	¿Cuál es su nombre? (él)
+352559	Wie heißt er?	9999010	♂︎ ¿Cómo se llama?
+352559	Wie heißt er?	9999011	♂︎ ¿Cuál es su nombre?
 352585	Bald ist Frühling	573282	La primavera llegará pronto
 352769	Ich mag Hunde	558715	Me gustan los perros
 352769	Ich mag Hunde	2206296	Los perros me gustan
@@ -1069,7 +1069,7 @@
 884	Links ist ein Geheimweg	635797	A la izquierda hay un pasadizo secreto
 886	Sie fordert das Unmögliche	1544039	Está pidiendo lo imposible
 886	Sie fordert das Unmögliche	1674327	Ella pide lo imposible
-887	Er ist spurlos verschwunden	1386600	Desapareció sin dejar rastro (él)
+887	Er ist spurlos verschwunden	1386600	♂︎ Desapareció sin dejar rastro
 893	Die Welt ist voller Dummköpfe	503643	El mundo está lleno de idiotas
 902	Sie trug einen schwarzen Hut	2969	Llevaba un sombrero negro
 906	Ich will unabhängiger sein	2971	Quiero ser más independiente
@@ -1107,7 +1107,7 @@
 1078	Ich brauche deinen Rat	3067	Necesito tu consejo
 1095	Pass gut auf dich auf	461127	Cuídate mucho
 1124	Hoffnung ist keine Strategie	1115680	La esperanza no es una estrategia
-1133	Das ist nicht seine Sache	4944406	No es asunto suyo (de él)
+1133	Das ist nicht seine Sache	4944406	♂︎ No es asunto suyo
 1142	Je eher, desto besser	1082817	Cuanto antes, mejor
 1143	Das ist nicht ganz richtig	9999000	Eso no está del todo bien
 1143	Das ist nicht ganz richtig	329727	No es del todo exacto
@@ -1235,7 +1235,7 @@
 182037	Ich gehe zu Fuß	1176570	Voy andando
 182037	Ich gehe zu Fuß	7411107	Iré a pie
 182042	Ich möchte etwas zum Lesen	1350966	Quiero algo para leer
-182045	Er ist in Kyoto angekommen	1023394	Ha llegado a Kioto (él)
+182045	Er ist in Kyoto angekommen	1023394	♂︎ Ha llegado a Kioto
 182048	Kann Ihr Bruder Auto fahren?	1279965	¿Tu hermano puede conducir un auto?
 182198	Die Bäume sind grün	475582	Los árboles son verdes
 330125	Weißt du, wer sie sind?	520736	¿Sabes quiénes son ellos?
@@ -1718,7 +1718,7 @@
 344347	Lassen Sie mich bitte durch	862011	Déjeme pasar, por favor
 344350	Es ist Viertel nach neun	1391505	Son las nueve y cuarto
 344355	Ich will nicht alleine leben	866862	No quiero vivir solo
-344360	Seine Freundlichkeit hat mich bewegt	1256930	Su gentileza me conmovió (de él)
+344360	Seine Freundlichkeit hat mich bewegt	1256930	♂︎ Su gentileza me conmovió
 344366	Er lebt gerne in Madrid	567200	A él le gusta vivir en Madrid
 344367	Diese Halle fasst zweitausend Personen	1855339	Esta sala puede albergar a dos mil personas
 344369	Gesundheit ist wichtiger als Reichtum	560931	La salud es más importante que la riqueza
@@ -5053,8 +5053,8 @@
 444671	Geh immer geradeaus	1694242	Sigue siempre recto
 444679	Die dritte Straße nach rechts	959936	La tercera calle a la derecha
 444684	Ich werde dich begleiten	1584242	Te acompañaré
-444710	Wie ist Ihr Name?	461028	¿Cómo se llama? (usted)
-444710	Wie ist Ihr Name?	180721	¿Cuál es su nombre? (usted)
+444710	Wie ist Ihr Name?	461028	👔 ¿Cómo se llama?
+444710	Wie ist Ihr Name?	180721	👔 ¿Cuál es su nombre?
 444725	Das Auto fährt schnell	503274	El automóvil corre rápido
 444725	Das Auto fährt schnell	2035795	El auto anda rápido
 444750	Nein, setz dich hin	855550	No, siéntate
@@ -10876,8 +10876,8 @@
 783553	Heute ist ein schönes Wetter	1069674	Hoy hace muy buen tiempo
 783553	Heute ist ein schönes Wetter	2168604	Hoy hace un tiempo espléndido
 783554	Der Fisch schwamm im Wasser	2079735	El pez nadaba en el agua
-783560	Wie ist ihr Name?	9999012	¿Cómo se llama? (ella)
-783560	Wie ist ihr Name?	9999013	¿Cuál es su nombre? (ella)
+783560	Wie ist ihr Name?	9999012	♀︎ ¿Cómo se llama?
+783560	Wie ist ihr Name?	9999013	♀︎ ¿Cuál es su nombre?
 783561	Wie ist dein Name?	449153	¿Cómo te llamas?
 783561	Wie ist dein Name?	1213833	¿Cuál es tu nombre?
 783565	Ich lebe in Schottland	2228146	Estoy viviendo en Escocia
@@ -19466,7 +19466,7 @@
 1523750	Ihr hättet euch vorstellen sollen	3866964	Ustedes deberían haberse presentado
 1523751	Sie hätten sich vorstellen sollen	3866963	Usted debería haberse presentado
 1524048	Manuel ist ein guter Nachbar	1399944	Manuel es un buen vecino
-1524093	Er verschwand spurlos	1386600	Desapareció sin dejar rastro (él)
+1524093	Er verschwand spurlos	1386600	♂︎ Desapareció sin dejar rastro
 1524177	Manuel nahm sich das Leben	1524246	Manuel se quitó la vida
 1524208	Manuel will nach Boston ziehen	1418985	Manuel quiere mudarse a Boston
 1524451	Eine Waffe könnte gelegen kommen	1233061	Un arma podría resultar útil
@@ -25892,7 +25892,7 @@
 2113550	Wir werden dort sein	2008062	Ahí estaremos
 2114098	Ich blute beim Beischlaf	1313786	Sangro cuando hago el amor
 2114661	Das ist ihres, nicht wahr?	475639	Es suyo, ¿verdad?
-2114709	Das geht ihn nichts an	4944406	No es asunto suyo (de él)
+2114709	Das geht ihn nichts an	4944406	♂︎ No es asunto suyo
 2115627	Er meidet mich	3272929	Él me evita
 2115984	Ich denke, dass Manuel lügt	2123195	Creo que Manuel está mintiendo
 2115987	Ich will nur reden	2114498	Solo quiero hablar

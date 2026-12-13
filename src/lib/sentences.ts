@@ -4,6 +4,25 @@ import { PAIRS } from "~/lib/constants";
 export const SENTENCES: string[] = [];
 let meaningToSentences = new Map<string, Set<string>>();
 
+export type TextMarker = "feminine" | "masculine" | "formal";
+
+const markerPattern = /^(♀︎|♀|♂︎|♂|👔)\s*/u;
+
+export function parseTextMarker(value: string): {
+  text: string;
+  marker?: TextMarker;
+} {
+  const match = value.match(markerPattern);
+  if (!match) return { text: value };
+
+  const marker = match[1].startsWith("♀")
+    ? "feminine"
+    : match[1].startsWith("♂")
+      ? "masculine"
+      : "formal";
+  return { text: value.slice(match[0].length), marker };
+}
+
 /**
  * Loads the sentences for a learning language, "<learn>-<known>".
  * If the data file is named "<known>-<learn>" the sentences are inverted.

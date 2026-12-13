@@ -10,6 +10,7 @@ import {
 } from "~/lib/theme";
 
 import BorderedCard from "~/components/BorderedCard";
+import TaggedText from "~/components/TaggedText";
 
 const switchBtnStyle = {
   background: "white",
@@ -47,7 +48,7 @@ export default function Meanings({
       outerBorderColor={CARD_OUTER_BORDER_COLOR}
     >
       <span className="selectable" style={{ fontSize, lineHeight: "1.5em" }}>
-        {meanings[index]}
+        <TaggedText value={meanings[index]} />
       </span>{" "}
       {count > 1 ? (
         <button

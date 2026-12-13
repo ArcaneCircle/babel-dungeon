@@ -9,7 +9,7 @@ import { _ } from "~/lib/i18n";
 import { getTTSEnabled, getSFXEnabled } from "~/lib/storage";
 import { successSfx, errorSfx, clickSfx } from "~/lib/sounds";
 import { MASTERED_STREAK, getCard, sendMonsterUpdate } from "~/lib/game";
-import { getSentencesForMeaning } from "~/lib/sentences";
+import { getSentencesForMeaning, parseTextMarker } from "~/lib/sentences";
 import { tts } from "~/lib/tts";
 import {
   MAIN_COLOR,
@@ -149,7 +149,7 @@ function Quiz({
 
   useEffect(() => {
     if (ttsEnabled && defaultMode && !showingResults && !document.hidden) {
-      tts(sentence);
+      tts(parseTextMarker(sentence).text);
     }
   }, [monster, showingResults]);
 
@@ -208,7 +208,7 @@ function Quiz({
 
   const onShow = useCallback(() => {
     if (ttsEnabled && !defaultMode) {
-      tts(sentence);
+      tts(parseTextMarker(sentence).text);
     } else if (sfxEnabled) {
       clickSfx.play();
     }
@@ -224,7 +224,7 @@ function Quiz({
   }, [monster.id, ttsEnabled, sfxEnabled, defaultMode]);
 
   const onMonsterClicked = useCallback(() => {
-    if (defaultMode || show) tts(sentence);
+    if (defaultMode || show) tts(parseTextMarker(sentence).text);
   }, [defaultMode, show, sentence]);
 
   const meaningsComp = useMemo(
