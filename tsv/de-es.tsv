@@ -202,6 +202,8 @@
 970	Wohin gehst du?	765244	¿A dónde vas?
 1032	Vergiss uns nicht!	3025	¡No te olvides de nosotros!
 1032	Vergiss uns nicht!	599184	¡No nos olvides!
+1044	👔 Haben Sie Berufserfahrung?	3037	👔 ¿Tiene experiencia profesional?
+1044	👔 Haben Sie Berufserfahrung?	1398591	👔 ¿Tiene experiencia laboral?
 1057	Der Wasserhahn tropft	3049	El grifo gotea
 1057	Der Wasserhahn tropft	952957	La canilla está goteando
 1131	Wem gehört das?	860365	¿A quién pertenece esto?
@@ -310,8 +312,8 @@
 344446	Tut das weh?	1171976	¿Eso duele?
 344451	Orangensaft oder Champagner?	3466760	¿Jugo de naranja o champaña?
 344542	Was macht er?	1248451	¿Qué hace él?
-344542	Was macht er?	563647	¿Qué está haciendo?
-344542	Was macht er?	754040	¿Qué hace?
+344542	Was macht er?	563647	♂ ¿Qué está haciendo?
+344542	Was macht er?	9999034	♂ ¿Qué hace?
 344545	Tote reden nicht	956991	Los muertos no hablan
 344643	Heute ist Montag	346619	Hoy es lunes
 344643	Heute ist Montag	745954	Es lunes hoy
@@ -654,6 +656,8 @@
 396509	Ich sang weiter	1372007	Yo seguí cantando
 396520	Ich bin erkältet	345499	Estoy resfriado
 396520	Ich bin erkältet	436668	Tengo un resfriado
+396624	👔 Bedienen Sie sich	1431010	👔 Sírvase usted mismo
+396624	👔 Bedienen Sie sich	1431021	👔 Sírvanse ustedes mismos
 396661	Kühe geben Milch	529097	Las vacas dan leche
 396842	Es regnet kaum	967575	Apenas llueve
 396844	Du kannst gehen	524748	Puedes irte
@@ -679,6 +683,7 @@
 399475	Er ist Jurastudent	854885	Es estudiante de Derecho
 399503	Er kann kommen	507086	Él puede venir
 399907	Spielt sie Klavier?	580954	¿Ella toca el piano?
+399917	👔 Sie schon wieder?	959888	👔 ¿Usted de nuevo?
 400250	Kann ich reinkommen?	330124	¿Puedo entrar?
 400250	Kann ich reinkommen?	456356	¿Puedo pasar?
 400717	Sie achten ihn	594574	Ellos lo respetan
@@ -797,6 +802,8 @@
 432486	Brot und Spiele	577106	Pan y circo
 432571	Nutze den Tag	3510697	Aprovecha el momento
 433644	Sozialismus oder Barbarei	1421998	Socialismo o barbarismo
+433828	👔 Sie sind unhöflich	2750053	👔 Son unos maleducados
+433828	👔 Sie sind unhöflich	2750054	👔 Usted es un maleducado
 435284	Du hast recht	2928	Tienes razón
 435635	Ich bin arm	454613	Soy pobre
 435799	Ich hasse Kaffee	457848	Odio el café
@@ -808,11 +815,6 @@
 437539	Gottes Wille zuerst	964673	Primero la voluntad de Dios
 437573	Sie lügen nie	1311886	Ellas no mienten nunca
 437573	Sie lügen nie	1311888	Ellos no mienten nunca
-437892	Fenster oder Gang?	508613	¿Ventana o pasillo?
-438284	Steh nicht da	1737174	No te quedes ahí parado
-438719	Sie ist eigensinnig	336315	Ella es una persona obstinada
-438719	Sie ist eigensinnig	865246	Ella es obstinada
-438790	Wie sagt man…?	602234	¿Cómo se dice…?
 77	Lass uns etwas versuchen!	2481	¡Intentemos algo!
 77	Lass uns etwas versuchen!	4825795	¡Déjanos intentar algo!
 78	Ich muss schlafen gehen	2482	Tengo que irme a dormir
@@ -1093,8 +1095,6 @@
 1023	Ich habe keine Ideen mehr	1706632	No tengo más ideas
 1031	Abschiede sind immer traurig	3024	Las despedidas siempre son tristes
 1034	👔 Welcher ist Ihr Koffer?	3027	👔 ¿Cuál es su maleta?
-1044	👔 Haben Sie Berufserfahrung?	3037	👔 ¿Tiene experiencia profesional?
-1044	👔 Haben Sie Berufserfahrung?	1398591	👔 ¿Tiene experiencia laboral?
 1048	Wer hat dieses Bild gemalt?	3041	¿Quién ha pintado este cuadro?
 1059	Ich möchte meine Wertsachen abholen	3051	Quiero recuperar mis objetos de valor
 1061	Ich habe einen Herzschrittmacher	3053	Llevo marcapasos
@@ -1287,6 +1287,7 @@
 338692	Ich habe eine Frage	338693	Tengo una pregunta
 338708	Es ist heute heiß	345513	Hoy hace calor
 338708	Es ist heute heiß	1285038	Hace calor hoy
+338721	👔 Bringen Sie Ihre Kinder mit	2278351	👔 Lleve a sus hijos
 338746	Erinnerst du dich an mich?	505866	¿Te acuerdas de mí?
 338755	Ich bin jetzt am Flughafen	574561	Estoy ahora en el aeropuerto
 339040	Ich habe nicht viel Geld	339039	No tengo mucho dinero
@@ -1628,6 +1629,7 @@
 342601	Kinder klettern gern auf Bäume	580922	A los niños les gusta trepar a los árboles
 342602	Und lüge vor allem nicht	1468151	Y sobre todo, no mientas
 342602	Und lüge vor allem nicht	1468152	Y lo más importante, no mientas
+342637	👔 Ich überlasse das Ihrer Beurteilung	526812	👔 Lo dejo a su juicio
 342655	Ich spreche ein bisschen Japanisch	2295615	Yo hablo un poco de japonés
 342655	Ich spreche ein bisschen Japanisch	1296266	Hablo un poco de japonés
 342659	Die Hühner suchten Nahrung	483438	Los pollos estaban buscando comida
@@ -1712,6 +1714,7 @@
 344343	Ich musste gestern hingehen	1394032	Tenía que ir ahí ayer
 344344	Es ist ein altes Klavier	431771	Es un piano viejo
 344344	Es ist ein altes Klavier	559840	Es un viejo piano
+344347	👔 Lassen Sie mich bitte durch	862011	👔 Déjeme pasar, por favor
 344350	Es ist Viertel nach neun	1391505	Son las nueve y cuarto
 344355	Ich will nicht alleine leben	866862	No quiero vivir solo
 344360	Seine Freundlichkeit hat mich bewegt	1256930	♂︎ Su gentileza me conmovió
@@ -1969,6 +1972,7 @@
 351630	Wo ist die nächste Apotheke?	743597	¿Dónde está la farmacia más cercana?
 351632	Das ist die einzige Alternative	609275	Ésta es la única alternativa
 351633	Hast du japanische Zeitungen?	838819	¿Tienes periódicos japoneses?
+351637	👔 Haben Sie ein günstigeres Zimmer?	5097983	👔 ¿Tiene una habitación más barata?
 351639	Ich habe jemanden schreien gehört	560741	Escuché a alguien gritar
 351639	Ich habe jemanden schreien gehört	2156797	He oído gritar a alguien
 351660	Die Party war total langweilig	2283816	La fiesta fue super aburrida
@@ -2482,12 +2486,14 @@
 358077	Lachen Sie mit ihnen	1392169	Ría con ellos
 358079	Ich höre mit meinen Ohren	1210081	Yo oigo con mis oídos
 358080	Ich denke mit meinem Kopf	451663	Pienso con la cabeza
+358082	👔 Nehmen Sie einen Regenschirm mit	1637843	👔 Llévese un paraguas
 358094	Er versprach, sie zu heiraten	539431	Él prometió casarse con ella
 358105	Spiel nicht mit seinen Gefühlen	567835	No juegues con sus sentimientos
 358106	Spiel nicht mit ihren Gefühlen	567835	No juegues con sus sentimientos
 358112	Er flüchtete mit dem Diamanten	621847	Ha huido con el diamante
 358124	Wie geht es dir?	397688	¿Cómo estás?
 358124	Wie geht es dir?	436132	¿Qué tal?
+358125	👔 Wie geht es Ihrer Mutter?	2294351	👔 ¿Cómo está su madre?
 358161	Hast du nichtalkoholische Getränke?	545606	¿Tienes bebidas sin alcohol?
 358162	Habt ihr nichtalkoholische Getränke?	2171017	¿Tienen bebidas sin alcohol?
 358212	Weißt du, wo sie ist?	566604	¿Sabes dónde está ella?
@@ -2626,8 +2632,10 @@
 359604	Bleibt, wo ihr seid	959925	Quedaos donde estáis
 359612	Kann ich dich begleiten?	965125	¿Puedo acompañarte?
 359618	Putz dir die Zähne	1090993	Cepíllate los dientes
+359621	👔 Wir werden Ihre Bedingungen annehmen	536570	👔 Aceptaremos sus condiciones
 359622	Wir werden eure Bedingungen annehmen	536569	Aceptaremos vuestras condiciones
 359629	Wie alt sind eure Kinder?	449921	¿Cuántos años tienen vuestros hijos?
+359630	👔 Wie alt sind Ihre Kinder?	342964	👔 ¿Qué edades tienen sus hijos?
 359634	Schließt bitte eure Augen	2079566	Por favor, cerrad los ojos
 359635	Deine Freunde werden dich vermissen	491226	Tus amigos te echarán de menos
 359639	Ich bügel meine Taschentücher	1639455	Estoy planchando mis pañuelos
@@ -3032,6 +3040,7 @@
 365007	Wo ist die Zahnpasta?	473453	¿Dónde está la pasta de dientes?
 365011	Er verriet sein Land	535830	Él traicionó a su país
 365014	Ich gehe in den Park	450251	Voy al parque
+365015	👔 Wie fühlen Sie sich heute?	1965448	👔 ¿Cómo se siente hoy?
 365026	Ich mag diese Jacke nicht	515925	No me gusta esta chaqueta
 365027	Der Zweite Weltkrieg endete 1945	1286357	La Segunda Guerra Mundial terminó el 1945
 365031	Bist du Chinese oder Japaner?	482390	¿Eres chino o japonés?
@@ -3045,6 +3054,7 @@
 365327	Das Schild zeigt den Weg	3275494	La señal indica el camino
 365332	Er ist aus Boston gekommen	337143	Él llegó de Boston
 365358	Was für eine schöne Stadt!	2120842	¡Qué ciudad tan bonita!
+365386	👔 Möchten Sie eine Nachricht hinterlassen?	2261065	👔 ¿Desea dejar un mensaje?
 365403	Sie laufen im Park	1586773	Corren en el parque
 365403	Sie laufen im Park	1586774	Están corriendo en el parque
 365410	Lasst uns singen und tanzen	454510	Cantemos y bailemos
@@ -3174,6 +3184,8 @@
 367443	Danke für das wunderbare Essen	1786848	Gracias por la espléndida comida
 367472	Sie ist einkaufen gegangen	855574	Ella fue de compras
 367475	Ich mag diese Kamera nicht	624219	No me gusta esta cámara
+367480	👔 Bitte warten Sie fünf Minuten	691369	👔 Por favor, espere cinco minutos
+367480	👔 Bitte warten Sie fünf Minuten	540431	👔 Espere cinco minutos, por favor
 367497	Sie geht nach Madrid	1713550	Ella va a Madrid
 367504	Nimm, was du willst	1325106	Toma lo que quieras
 367505	Ich habe heute Abend Zeit	1123465	Estoy disponible esta noche
@@ -3307,6 +3319,7 @@
 369748	Ich habe es gründlich untersucht	872426	Lo estudié en profundidad
 369749	Ich blättere die Buchseite um	951424	Paso la página del libro
 369769	Alles läuft sehr gut	855626	Todo va muy bien
+369786	👔 Fragen Sie mich etwas Einfacheres	513061	👔 Pregúnteme algo más fácil
 369790	100 Cent sind ein Dollar	5050517	Cien centavos son un dólar
 369797	Billiger Sake macht krank	2761152	El sake barato hace mal
 369799	Wir haben morgen einen Test	780996	Mañana tenemos un examen
@@ -3516,6 +3529,7 @@
 373133	Der Glaube kann Berge versetzen	873791	La fe puede mover montañas
 373322	👔 Wie geht es Ihnen?	1308776	👔 ¿Cómo está usted?
 373561	Ich wechsle mein Hemd	5099644	Me estoy cambiando la camisa
+373563	👔 Bitte tauschen Sie es aus	8309964	👔 Por favor, reemplácelo
 373580	Ich muss meine Haare zurechtmachen	764755	Tengo que arreglar mi cabello
 374090	Er ist nicht zuhause, oder?	545566	Él no está en casa, ¿verdad?
 374130	Die Nacht war sehr still	1070368	La noche estaba muy silenciosa
@@ -3538,6 +3552,7 @@
 375481	Er hat einen Hund	5051233	Tiene un perro
 375487	Er ist immer pünktlich	5018801	Es siempre puntual
 375496	Ich bin zu Hause	1013884	Estoy en casa
+375497	👔 Zeigen Sie mir Ihre Zunge	1654697	👔 A ver su lengua
 375502	Fühlst du dich heute besser?	866098	¿Te sientes hoy mejor?
 375904	Du kannst nicht „nein“ sagen	375905	No puedes decir "no"
 375959	Er spielt sehr gut	2716663	Juega muy bien
@@ -3561,6 +3576,7 @@
 379019	Sie standen alle gleichzeitig auf	564214	Se pusieron todos de pie al mismo tiempo
 379148	Sie ist bloß ein Kind	1063166	Sólo es una niña
 379224	Im August ist kein Unterricht	574364	No hay clases en agosto
+379441	👔 Vergessen Sie die Fahrkarte nicht	1289007	👔 No se olvide del billete
 379598	Der Bildende-Kunst-Lehrer malt die Nacht	618659	El profesor de plástica pinta la noche
 379801	Er ist heute zu Hause	743649	Él está en casa hoy
 379802	Affen klettern auf Bäume	1465152	Los monos se suben a los árboles
@@ -3694,6 +3710,7 @@
 387023	Was zu beweisen war	608454	Lo que se quería demostrar
 387146	Kann er Französisch sprechen?	580893	¿Él habla francés?
 387150	Dieser Sender spielt gute Musik	5118550	Esta frecuencia pasa buena música
+387242	👔 Darf ich Ihr Fahrrad ausleihen?	8967907	👔 ¿Puedo tomar prestada su bicicleta?
 387249	Kühe geben uns Milch	628987	Las vacas nos dan leche
 387988	Hast du nichts zu tun?	524564	¿No tienes nada que hacer?
 387989	Mein jüngerer Bruder schläft noch	330121	Mi hermano menor aún duerme
@@ -3704,6 +3721,7 @@
 389135	Ich gehe zur Bank	564464	Voy al banco
 390341	Sie hat gestern Gemüse gekauft	1272348	Ella compró verduras ayer
 390341	Sie hat gestern Gemüse gekauft	1642978	Ella ayer compró verduras
+391497	👔 Beschreiben Sie den Unfall detailliert	1712611	👔 Describa el accidente en detalle
 391509	Meinst du das ernst?	506850	¿Hablas en serio?
 391510	Bitte öffne die Tür	908636	Abre la puerta, por favor
 391510	Bitte öffne die Tür	2308989	Por favor, abre la puerta
@@ -3818,6 +3836,7 @@
 394294	Jemand ruft nach dir	1104032	Alguien te está llamando
 394298	Trotzdem irrst du dich	1901743	Incluso así, estás equivocado
 394299	Du kannst tippen, nicht wahr?	1510660	¿Puedes teclear, o no?
+394346	👔 Bitte geben Sie mir das	1057242	👔 Por favor, deme eso
 394349	Das ist meine Hose	580467	Ésos son mis pantalones
 394441	Dann nehme ich Hühnchen	1952270	Bueno, entonces quiero pollo
 394459	Deutschland ist eine parlamentarische Republik	997170	Alemania es una república parlamentaria
@@ -3875,6 +3894,7 @@
 396246	Ich bin auch Lehrer	1284887	Yo también soy profesor
 396250	Zum Mitnehmen oder zum Hieressen?	1659739	¿Para servir o para llevar?
 396273	Herr Doktor, mein Magen schmerzt	503469	Doctor, me duele el estómago
+396290	👔 Atmen Sie bitte tief ein	1415391	👔 Por favor, respire profundamente
 396296	Jeder hat irgendeinen Makel	357269	Todo el mundo tiene algún defecto
 396330	Den letzten beißen die Hunde	1303471	El último mono es el que se ahoga
 396334	PS: Ich liebe dich	1736967	PD: Te amo
@@ -3926,8 +3946,6 @@
 396609	Dieses Lied macht mich fröhlich	1901671	Esta canción me pone feliz
 396617	Es war ein schlechtes Konzert	5027119	Fue un pésimo concierto
 396621	Kann ich mit dir sprechen?	990078	¿Puedo hablar contigo?
-396624	👔 Bedienen Sie sich	1431010	👔 Sírvase usted mismo
-396624	👔 Bedienen Sie sich	1431021	👔 Sírvanse ustedes mismos
 396639	Banken öffnen um 9 Uhr	5041337	Los bancos abren a las nueve de la mañana
 396639	Banken öffnen um 9 Uhr	878777	Los bancos abren a las nueve
 396640	Er arbeitet bei einer Bank	783642	Él trabaja en un banco
@@ -3945,6 +3963,7 @@
 396856	👔 Das ist für Sie	615962	👔 Es para ustedes
 396857	Manuel kam als Letzter an	922680	Manuel llegó el último
 396908	Der Wettbewerb ist heftig geworden	1494453	La competición se volvió encarnizada
+396914	👔 Würden Sie bitte langsamer sprechen?	1082701	👔 ¿Le importaría hablar más despacio, por favor?
 396928	Dieser Roman langweilt mich	631152	Esta novela me aburre
 396930	Sie verkaufen Fisch und Fleisch	952021	Ellos venden pescado y carne
 396931	Fische leben im Wasser	449935	Los peces viven en el agua
@@ -4009,6 +4028,7 @@
 398020	Ich schwimme einmal pro Woche	638547	Yo nado una vez a la semana
 398579	Sie verließen das sinkende Schiff	1390061	Ellos abandonaron el barco que se hundía
 398598	Mein Vater ist schweigsam	2210169	Mi padre es callado
+398608	👔 Wollen Sie Speck oder Wurst?	5991624	👔 ¿Quiere tocino o salchicha?
 398609	Ich kann nur GIF-Dateien importieren	1361840	Sólo puedo importar archivos GIF
 398610	Dieses Buch ist voller Fehler	634808	Este libro está lleno de errores
 398610	Dieses Buch ist voller Fehler	2255914	Este libro está lleno de fallos
@@ -4053,7 +4073,6 @@
 399791	Das Feuer erlosch von alleine	1099528	El fuego se apagó solo
 399794	Ich wärmte mich am Feuer	1002925	Me calenté junto al fuego
 399893	Ich sammle silberne Kaffeelöffel	5117041	Colecciono cucharitas de café de plata
-399917	👔 Sie schon wieder?	959888	👔 ¿Usted de nuevo?
 399922	Wir begannen eine ernsthafte Unterhaltung	1483220	Entramos a una conversación seria
 399925	Lass mich mich darum kümmern	1405530	Déjame manejar esto
 399925	Lass mich mich darum kümmern	358615	Déjamelo a mí
@@ -4066,6 +4085,8 @@
 400115	Es begann heftig zu regnen	1603509	Empezó a llover fuerte
 400123	Mozarts Leben war sehr kurz	491374	La vida de Mozart fue muy corta
 400211	Sie riet mir, dort hinzugehen	963091	Ella me aconsejó que fuera allá
+400228	👔 Folgen Sie bitte meinem Rat	928618	👔 Por favor siga mi consejo
+400228	👔 Folgen Sie bitte meinem Rat	5033834	👔 Siga por favor mi recomendación
 400244	Wo wurdest du geboren?	706932	¿Dónde naciste?
 400248	Ich spiele gerne Golf	581212	Me gusta jugar golf
 400248	Ich spiele gerne Golf	708552	Me gusta jugar al golf
@@ -4116,6 +4137,7 @@
 402920	Er ist zu empfindlich	810011	Es demasiado sensible
 403017	Meine Muttersprache ist Japanisch	855588	Mi lengua materna es el japonés
 403038	👔 Verstehen Sie Frau Kunze?	1180615	👔 ¿Entiende a la Sra. Kunze?
+403049	👔 Ja, ich verstehe Sie gut	1567635	👔 Sí, le entiendo bien
 403052	Wo ist der Flughafen?	995172	¿Dónde está el aeropuerto?
 403064	Ja, ich verstehe. Danke schön	454589	Sí, entiendo. Gracias
 403069	Ist das der Bahnhof?	2940414	¿Es esa la estación?
@@ -4316,6 +4338,7 @@
 408763	Ich bade gerne im Meer	940090	Me gusta bañarme en el mar
 408765	Ich habe Manuel glücklich gemacht	618628	He hecho feliz a Manuel
 408765	Ich habe Manuel glücklich gemacht	618629	Hice feliz a Manuel
+408778	👔 Erlauben Sie mir, mich vorzustellen?	1444590	👔 ¿Me permite presentarme?
 408781	Es scheint zu regnen	1240367	Parece que está lloviendo
 408783	Du kannst mich Manuel nennen	1567293	Puedes llamarme Manuel
 408783	Du kannst mich Manuel nennen	3562736	Me puedes llamar Manuel
@@ -4388,6 +4411,7 @@
 412272	Bist du ein japanischer Student?	1502257	¿Eres un estudiante japonés?
 412273	Hast du ein eigenes Zimmer?	633106	¿Tienes un cuarto propio?
 412275	Wie lange werdet ihr hierbleiben?	1003629	¿Cuánto tiempo os quedaréis aquí?
+412276	👔 Haben Sie das Konzert aufgenommen?	2690593	👔 ¿Usted grabó ese concierto?
 412283	Vergleiche deine Antwort mit Manuels	922547	Compara tu respuesta con la de Manuel
 412299	Ich bin dem Tod entkommen	1446251	Huí de la muerte
 412303	Gold ist schwerer als Eisen	553612	El oro pesa más que el fierro
@@ -4481,6 +4505,7 @@
 415298	Wird in Mexiko Spanisch gesprochen?	1732217	¿Se habla español en México?
 415520	Manuel hat zwei Katzen	1037413	Manuel tiene dos gatos
 415535	👔 Haben Sie japanische Zeitschriften?	343465	👔 ¿Tiene revistas japonesas?
+415596	👔 Bitte setzen Sie sich doch!	614450	👔 Tome asiento, por favor
 415597	Bitte setz dich doch!	462485	Siéntate, por favor
 415597	Bitte setz dich doch!	5050860	Sentate, por favor
 415597	Bitte setz dich doch!	5050864	Sentate por favor
@@ -4682,6 +4707,8 @@
 432615	Vergib mir meine Sünden!	922343	¡Perdona mis pecados!
 432620	Mein Vater vergisst alles	867228	Mi padre se olvida de todo
 432621	Ich hatte einen Arbeitsunfall	726946	Tuve un accidente en el trabajo
+432633	👔 Warten Sie bitte fünf Minuten	540431	👔 Espere cinco minutos, por favor
+432633	👔 Warten Sie bitte fünf Minuten	691369	👔 Por favor, espere cinco minutos
 432635	Lernst du jeden Tag?	481202	¿Estudias diariamente?
 432635	Lernst du jeden Tag?	860431	¿Estudias cada día?
 432645	Ich wurde in Kyoto geboren	743614	Nací en Kioto
@@ -4695,8 +4722,6 @@
 433370	Die Suppe ist zu salzig	431993	La sopa está demasiado salada
 433587	Wo ist mein Buch?	481456	¿Dónde está mi libro?
 433635	Sie werden nicht durchkommen!	433632	¡No pasarán!
-433828	👔 Sie sind unhöflich	2750053	👔 Son unos maleducados
-433828	👔 Sie sind unhöflich	2750054	👔 Usted es un maleducado
 433883	Wir waren sehr müde	543568	Estábamos muy cansados
 435166	Wie geht es deiner Frau?	768638	¿Cómo está tu mujer?
 435166	Wie geht es deiner Frau?	1147825	¿Cómo está su esposa?
@@ -4731,9 +4756,11 @@
 437604	Und niemand half dir?	2747	¿Y nadie te ayudó?
 437640	Er ist älter als ich	401617	Él es mayor que yo
 437812	Seine Gehirntätigkeit war sehr aktiv	1468173	Las funciones de su cerebro fueron muy activas
+437892	Fenster oder Gang?	508613	¿Ventana o pasillo?
 437911	Wir müssen etwas tun!	634788	Tenemos que hacer algo
 437916	Das ist eine interessante Information	453687	Es una información interesante
 437921	Ist das ein aktuelles Foto?	2496	¿Es una foto reciente?
+438284	Steh nicht da	1737174	No te quedes ahí parado
 438348	Sie zeigte ihr Talent	592576	Ella exhibió sus talentos
 438376	Das ist zu hell	1751760	Está demasiado claro
 438378	Schreib sofort an ihn!	922699	¡Escríbele inmediatamente!
@@ -4745,10 +4772,13 @@
 438707	Ich werde es tun	445877	Lo haré yo
 438707	Ich werde es tun	3949483	Lo haré
 438718	Wie teuer ist dies?	436194	¿Cuánto cuesta?
+438719	Sie ist eigensinnig	336315	Ella es una persona obstinada
+438719	Sie ist eigensinnig	865246	Ella es obstinada
 438747	Ich frühstücke jeden Morgen	1633568	Desayuno todas las mañanas
 438747	Ich frühstücke jeden Morgen	1633569	Tomo el desayuno cada mañana
 438755	Sie hat seine Mutter umgebracht	504507	Ella mató a su madre
 438764	Er stellte mir zwei Fragen	493759	Él me hizo dos preguntas
+438790	Wie sagt man…?	602234	¿Cómo se dice…?
 438806	Sag stets die Wahrheit	576666	Di siempre la verdad
 438824	Sie tötete ihn erbarmungslos	609825	Ella lo mató a sangre fría
 438836	Er möchte nach Amerika gehen	1354779	Él quiere ir a Estados Unidos
@@ -4810,6 +4840,8 @@
 440198	Sie ist nett	1051803	Ella es amable
 440198	Sie ist nett	1306049	Ella es gentil
 440371	Das ist ein anderes Problem	1756536	Eso es otro problema
+440487	👔 Bitte schließen Sie die Tür	1751778	👔 Cierren la puerta, por favor
+440487	👔 Bitte schließen Sie die Tür	1751779	👔 Por favor, cierre la puerta
 440488	Bitte schließ die Tür	401606	Cierra la puerta, por favor
 440488	Bitte schließ die Tür	1003485	Por favor, cierra la puerta
 440775	Wasch dir die Hände	1051757	Lávate las manos
@@ -4931,6 +4963,7 @@
 442656	Dabei kommt nichts Gutes heraus	1614205	Eso no lleva a nada bueno
 442671	Alter schützt vor Torheit nicht	577875	La barba no hace al filósofo
 442712	Das ist eine japanische Puppe	2140516	Esta es una muñeca japonesa
+442757	👔 Habe ich Ihnen weh getan?	874985	👔 ¿Le he hecho daño?
 443190	Wann beginnt der Film?	1405537	¿Cuándo empieza la película?
 443191	Magst du Filme?	2386983	¿Te gustan las películas?
 443192	War der Film gut?	746478	¿Fue buena la película?
@@ -5012,6 +5045,7 @@
 444589	Beide Gebäude sind abgebrannt	580875	Los dos edificios se quemaron
 444590	Das ist dein Hut, oder?	679528	Éste es tu sombrero, ¿no?
 444619	Komm mit!	1383049	Ven conmigo
+444620	👔 Hat Ihnen das Essen geschmeckt?	434491	👔 ¿Le gustó la comida?
 444667	Wir hatten gestern einige Besucher	1777607	Ayer tuvimos visitas
 444671	Geh immer geradeaus	1694242	Sigue siempre recto
 444679	Die dritte Straße nach rechts	959936	La tercera calle a la derecha
@@ -5115,6 +5149,7 @@
 446568	Ich habe nichts verstanden	6688550	No he comprendido nada
 446595	Die Autobatterie ist leer	1940153	La batería del auto está muerta
 446604	Kann ich das Fenster öffnen?	1627385	¿Puedo abrir la ventana?
+446624	👔 Legen Sie Ihre Waffen nieder	336763	👔 Bajen sus armas
 446656	Ich hab jetzt etwas Geld	936339	Ahora tengo un poco de dinero
 446666	Beide Eltern leben noch	1715945	Los dos padres aún viven
 446731	Was hatte er vor?	1751517	¿Qué pretendía?
@@ -5312,7 +5347,7 @@
 452060	Spinnen weben Netze	1196367	Las arañas tejen redes
 452097	Ich beende gerade die Hausaufgaben	1459769	Estoy terminando mis deberes
 452128	Sie ist Fremden gegenüber schüchtern	1501386	Ella es tímida con los extraños
-452133	Was macht sie?	754040	¿Qué hace?
+452133	Was macht sie?	754040	♀ ¿Qué hace?
 452141	Vielleicht wusste sie die Antwort	1671801	Quizás ella supiera la respuesta
 452145	Sie sehen Dan	1364630	Ellos ven a Dan
 452173	Sie ist Lehrerin	453867	Ella es profesora
@@ -5330,6 +5365,7 @@
 452243	Ruf sie jetzt nicht an	2053169	No la llames ahora
 452243	Ruf sie jetzt nicht an	2053175	No telefonees a ella ahora
 452246	Estella und ich gehen spazieren	1079773	Estella y yo nos vamos de paseo
+452452	👔 Herr Crouch, was machen Sie?	867012	👔 Señor Crouch, ¿qué hace usted?
 452464	Wir sehen jeden Abend fern	2152565	Vemos la televisión todas las tardes
 452474	Die Kirschbäume standen in Blüte	1070378	Los cerezos estaban en flor
 452476	Meine Großmutter spricht langsam	1270427	Mi abuela habla despacio
@@ -5369,6 +5405,7 @@
 453951	Mein Großvater liest sehr gerne	453970	A mi abuelo le gusta mucho leer
 453975	Diese Schlange ist nicht giftig	459171	Esta serpiente no es venenosa
 453983	Er arbeitet in der Automobilindustrie	560923	Él trabaja en la industria automovilística
+453988	👔 Rufen Sie mich morgen an!	9999017	👔 Llámeme mañana
 453994	Es regnet wieder	453852	¡Está lloviendo otra vez!
 453994	Es regnet wieder	614464	Vuelve a llover
 453994	Es regnet wieder	1316020	Está lloviendo de nuevo
@@ -5411,6 +5448,7 @@
 454287	Ich hatte eine Idee	1396114	Tuve una idea
 454321	Ich kenne ihn	329910	Lo conozco
 454321	Ich kenne ihn	1288008	Le conozco
+454763	👔 Für was interessieren Sie sich?	1749281	👔 ¿Qué le interesa?
 454768	Sie kann nicht Klavier spielen	342863	Ella no sabe tocar el piano
 454771	Ihr arbeitet zu viel	808100	Trabajáis demasiado
 454773	Wohnt ihr hier?	894292	¿Vivís aquí?
@@ -5522,6 +5560,7 @@
 461383	Was hat sie gesagt?	667224	¿Qué dijo ella?
 461383	Was hat sie gesagt?	900654	¿Qué dijo?
 461385	Er braucht Geld	1060956	Necesita dinero
+461390	👔 Haben Sie das selbst gemacht?	1809992	👔 ¿Lo ha hecho usted mismo?
 461391	Sie ist zu allen nett	461063	Ella es amable con todo el mundo
 461393	Kennst du seinen älteren Bruder?	461067	¿Conoces a su hermano mayor?
 461397	Das Leben ist voller Abenteuer	560944	La vida está llena de aventuras
@@ -5620,6 +5659,7 @@
 469782	Ist das deine Familie?	2059646	¿Esta es tu familia?
 469788	Mir ist kalt	436326	Tengo frío
 469904	Komm nicht herein	1181003	No entrar
+469942	👔 Warum beschuldigen Sie meinen Sohn?	1433793	👔 ¿Por qué acusa a mi hijo?
 470147	Frühstückst du zu Hause?	508668	¿Desayunas en casa?
 470163	Er ist betrunken	338531	Él está borracho
 470192	Womit hast du es geöffnet?	500451	¿Con qué lo abriste?
@@ -5642,6 +5682,7 @@
 473621	Wie gefällt dir New York?	473672	¿Te gusta New York?
 473621	Wie gefällt dir New York?	763399	¿Qué te parece Nueva York?
 473694	Sein Pulli ist grau	435119	Su suéter es gris
+473786	👔 Lassen Sie mich in Ruhe!	510995	👔 ¡Déjeme en paz!
 473792	Spanisch ist seine Muttersprache	455012	El español es su lengua materna
 473795	Dieses Buch kostet 4 Dollar	1132709	Este libro cuesta cuatro dólares
 473798	Sie nennen ihn Manuel	358514	Ellos lo llaman Manuel
@@ -5662,6 +5703,8 @@
 474765	Hier sind unsere Bücher	699463	Aquí están nuestros libros
 474770	Viele Amerikaner mögen schnelle Autos	1827718	A muchos estadounidenses les gustan los autos veloces
 474864	Wie viel Geld möchtest du?	580512	¿Cuánto dinero quieres?
+474865	👔 Wie viel Geld möchten Sie?	580513	👔 ¿Cuánto dinero quiere?
+474865	👔 Wie viel Geld möchten Sie?	580516	👔 ¿Cuánto dinero quieren?
 474866	Wie viel Geld möchtet ihr?	580514	¿Cuánto dinero queréis?
 474882	Er war Amerikaner von Geburt	1813107	Él era americano de nacimiento
 475460	Es ist seins, nicht wahr?	475639	Es suyo, ¿verdad?
@@ -5675,7 +5718,9 @@
 475728	Ich werde einen Polizisten rufen	4998517	Voy a llamar a un policía
 475759	Nach Leiden kommt Wohlstand	1303018	Tras la tempestad, viene la calma
 475762	Jeder hat seinen eigenen Geschmack	1285895	Cada uno tiene sus propios gustos
+475816	👔 Können Sie es bitte aufschreiben?	456632	👔 ¿Puede escribirlo, por favor?
 475824	Spricht sie Französisch?	342728	¿Ella habla francés?
+475874	👔 Entschuldigen Sie, ich bin aufgeschmissen	332225	👔 Disculpa, estoy perdido
 475877	Hast du gut geschlafen?	434495	¿Has dormido bien?
 475881	Ich wasche meine Socken	888601	Me lavo los calcetines
 476082	Er lebt hier nicht mehr	452930	Él ya no vive aquí
@@ -5734,6 +5779,7 @@
 478442	Die Temperatur ist plötzlich gefallen	1431271	La temperatura cayó repentinamente
 478447	Es regnete Stunde um Stunde	1512950	Llovió por horas y horas
 478449	Wo wollen wir uns treffen?	989539	¿Dónde nos encontraremos?
+478452	👔 Bitte warten Sie dreißig Minuten	863573	👔 Por favor, espere treinta minutos
 478457	Seine Freundin ist Japanerin	1047484	Su amiga es japonesa
 478457	Seine Freundin ist Japanerin	479849	Su novia es japonesa
 478460	Mathematik ist ein gutes Fach	2716904	Matemáticas es una buena asignatura
@@ -5853,6 +5899,8 @@
 487909	Ich bin beim Lesen eingeschlafen	1562266	Me quedé dormido mientras leía
 488898	Das Flugblatt ist kostenlos	560735	El folleto no tiene costo
 489750	Warum nicht?	504549	¿Por qué no?
+490814	👔 Möchten Sie mit uns essen?	1089721	👔 ¿Quieren comer con nosotros?
+490814	👔 Möchten Sie mit uns essen?	1089722	👔 ¿Le gustaría comer con nosotros?
 492423	Darf ich hier rauchen?	945488	¿Puedo fumar aquí?
 492427	Ich werde es ihm erklären	1864312	Se lo explicaré a él
 492429	Ich werde es ihr erklären	952187	Yo se lo explicaré
@@ -7897,7 +7945,7 @@
 626985	Wir streben nach Glück	1575325	Nosotros aspiramos a la felicidad
 626997	David ist sehr aktiv	1147909	David es muy activo
 627005	Du bist kein Feigling	1288287	Tú no eres un cobarde
-627006	Sie sind kein Feigling	1291804	Usted no es ningún cobarde
+627006	👔 Sie sind kein Feigling	1291804	👔 Usted no es ningún cobarde
 627021	Herr Green ist Geschichtslehrer	710218	El señor Green es profesor de historia
 627269	Rede keinen Unsinn!	859890	No hables tonterías
 627288	Ich habe ein Buch geholt	1644274	Traje un libro
@@ -7916,13 +7964,12 @@
 627567	Friss nicht wie ein Schwein!	856254	No comas como cerdo
 627571	Ich brauche momentan kein Geld	1081957	De momento no necesito dinero
 627641	Könnte ich Frau Brown sprechen?	2799	¿Puedo hablar con la Sra. Brown?
-627796	Zimmerservice. Kann ich Ihnen helfen?	688398	Servicio de habitaciones. ¿Puedo ayudarle?
 628044	Wo kann ich parken?	1084512	¿Dónde puedo aparcar?
 628149	Sie hat sehr gute Manieren	997154	Ella tiene muy buenos modales
 628245	Kannst du schnell rennen?	580908	¿Puedes correr rápido?
 628267	Wir gehen ins Kino	627347	Vamos al cine
 628365	Was soll die ganze Aufregung?	1731795	¿Qué es todo el alboroto?
-628406	Lassen Sie sich Zeit	1405314	Tómese su tiempo
+628406	👔 Lassen Sie sich Zeit	1405314	👔 Tómese su tiempo
 628459	Das gehört meinem Bruder	867056	Esto es de mi hermano
 628459	Das gehört meinem Bruder	867057	Esto le pertenece a mi hermano
 628459	Das gehört meinem Bruder	867148	Eso es de mi hermano
@@ -7966,8 +8013,6 @@
 630346	Wir brauchen etwas zu essen	1598173	Necesitamos algo que comer
 630370	Darf ich dich etwas fragen?	1011420	¿Puedo hacerte una pregunta?
 630370	Darf ich dich etwas fragen?	1408472	¿Te puedo preguntar algo?
-630371	Darf ich Sie etwas fragen?	795577	¿Puedo hacerle una pregunta?
-630371	Darf ich Sie etwas fragen?	795578	¿Puedo hacerles una pregunta?
 630405	Sein Brief enthielt ein Bild	2431986	Su carta contenía una foto
 630434	Gibt es objektive Geschichte?	1471206	¿Existe la historia objetiva?
 631079	Er spricht auch Französisch	336298	Él también habla francés
@@ -7992,7 +8037,7 @@
 632489	Sie ist meine Freundin	651704	Ella es amiga mía
 632489	Sie ist meine Freundin	3252716	Es mi novia
 632494	Ich lerne gern Englisch	507307	Me gusta estudiar inglés
-632887	Haben Sie Thunfisch?	434597	¿Tiene atún?
+632887	👔 Haben Sie Thunfisch?	434597	👔 ¿Tiene atún?
 632888	Hast du Thunfisch?	5047022	¿Tienes atún?
 632936	Wir lernen Chinesisch	464443	Estudiamos chino
 632945	Ich will dein Mitleid nicht	1600504	No quiero tu compasión
@@ -8139,7 +8184,6 @@
 640937	Sie aß kaum etwas	2856201	Ella apenas comió
 640939	Schauen wir mal	2440292	Veamos
 641023	Ich habe viel Geld	641029	Tengo mucho dinero
-641047	Vergessen Sie den Tod nicht	5019750	No se olvide de la muerte
 641094	Mein Auto ist kaputt	456414	Mi coche está averiado
 641094	Mein Auto ist kaputt	9432587	Mi coche está roto
 641095	Kommen die auch?	1082745	¿Ellos también vienen?
@@ -8152,13 +8196,10 @@
 641132	Er versteht Physik	2411643	Él sabe de física
 641144	Er hat sie umarmt	1328391	Él la abrazó
 641164	Er braute Bier	994890	Él hacía cerveza
-641166	Können Sie einen Moment warten?	1923531	¿Podría esperar un momento?
 641171	Sie können mich verstehen	642178	Ellos pueden entenderme
 641171	Sie können mich verstehen	1007678	Ellos me pueden comprender
 641181	Ich glaube nicht an Religion	599079	No creo en la religión
 641188	Wie viele Schwestern hast du?	670893	¿Cuántas hermanas tienes?
-641190	Wie viele Schwestern haben Sie?	670903	¿Cuántas hermanas tienen?
-641190	Wie viele Schwestern haben Sie?	877507	¿Cuántas hermanas tiene usted?
 641193	Stimmt etwas nicht?	1991828	¿Algo anda mal?
 641235	Irgendwann wird es ihm leidtun	1726845	Algún día lo lamentará
 641243	Denk mal drüber nach	2510119	Piensa en ello
@@ -8167,11 +8208,9 @@
 641290	Ich werde darüber nachdenken	702555	Me lo pensaré
 641290	Ich werde darüber nachdenken	1446612	Pensaré en ello
 641587	Ich hätte gern Hühnersuppe	455790	Quisiera sopa de pollo
-641636	Wo haben Sie Italienisch gelernt?	641824	¿Dónde ha aprendido italiano?
 641699	Sie war taub und blind	727869	Ella era sorda y ciega
 641727	Die Preise sind plötzlich gefallen	1020587	Los precios bajaron súbitamente
 641731	Ich habe Manuel unterwegs getroffen	1361853	Me encontré en el camino con Manuel
-641746	Könnten Sie das bitte buchstabieren?	2445189	¿Podría deletrearlo, por favor?
 641749	Ist es auf dieser Straßenseite?	456030	¿Está de este lado de la calle?
 641751	Wem sieht er ähnlich?	541306	¿A quién se parece?
 641764	Weil ich Übersetzer werden möchte	791011	Porque quiero ser traductor
@@ -8214,10 +8253,9 @@
 642368	Ein Einzelzimmer mit Bad bitte	1688012	Pieza individual con baño, por favor
 642370	Was kostet ein Kilo Ananas?	436222	¿Cuánto cuesta el kilo de piña?
 642386	Manuel spielt immer Videospiele	611386	Manuel siempre está ocupado con juegos de vídeo
-642451	Womit haben Sie es aufgemacht?	500451	¿Con qué lo abriste?
 642470	Ich mag Uhren	947269	Me gustan los relojes
 642485	Er hat es detailliert erklärt	2444398	Se lo explicó con detalle
-642601	Wohnen Sie in Sasayama?	339854	¿Usted vive en Sasayama?
+642601	👔 Wohnen Sie in Sasayama?	339854	👔 ¿Usted vive en Sasayama?
 642621	Fußball ist beliebter als Tennis	1197364	El fútbol es más popular que el tenis
 642652	Der Premierminister ist zurückgetreten	2856506	El Primer Ministro dimitió
 642659	Sie hasst Karotten	1084848	Ella odia las zanahorias
@@ -8258,9 +8296,6 @@
 644016	Ich spreche kein Französisch	1266407	Yo no puedo hablar en francés
 644016	Ich spreche kein Französisch	2100660	No hablo nada de francés
 644020	Er lief um sein Leben	2792744	Él corrió por su vida
-644024	Haben Sie das in größer?	434593	¿Tiene esto en una talla más grande?
-644024	Haben Sie das in größer?	646778	¿Lo tienen en una talla más grande?
-644040	Wie möchten Sie Ihren Kaffee?	1780117	¿Cómo quiere su café?
 644083	Ich fühlte mich übergangen	6089644	Me sentí excluido
 644134	Hör nicht auf sie	956993	No la escuches
 644157	Er ist über vierzig	741830	Él tiene más de cuarenta años
@@ -8308,7 +8343,7 @@
 645807	Ich mag Manuel	710226	Me gusta Manuel
 646219	Wir schalteten das Radio ein	862919	Encendimos la radio
 646677	Mein Vater starb an Krebs	865242	Mi padre murió de cáncer
-646696	Sie sind Arzt	531721	Usted es un médico
+646696	👔 Sie sind Arzt	531721	👔 Usted es un médico
 646699	Mein Bruder sammelt gern Briefmarken	1747453	A mi hermano le gusta coleccionar estampillas
 646816	Meine Mutter lebt allein	1574734	Mi madre vive sola
 646817	Hast du heute Morgen gefrühstückt?	562032	¿Has desayunado esta mañana?
@@ -8493,7 +8528,7 @@
 657223	Ich habe nur einen Wunsch	1445027	Solo tengo un deseo
 657224	Sie beantwortete nicht alle Fragen	1239164	Ella no respondió a todas las preguntas
 657228	Isst du Fleisch?	1101065	¿Comes carne?
-657229	Essen Sie Fleisch?	753499	¿Come usted carne?
+657229	👔 Essen Sie Fleisch?	753499	👔 ¿Come usted carne?
 657230	Esst ihr Fleisch?	1240478	¿Coméis carne?
 657330	Der Buchladen ist geöffnet	462597	La librería está abierta
 657342	Warum bist du weggelaufen?	343145	¿Por qué huiste?
@@ -8557,7 +8592,7 @@
 659830	Ich kenne eine Abkürzung	1216425	Conozco un atajo
 659850	Zu verkaufen	659839	Se vende
 659867	Ich fühle mich schuldig	812488	Me siento culpable
-659975	Haben Sie eine Kreditkarte?	1403460	¿Tiene una tarjeta de crédito?
+659975	👔 Haben Sie eine Kreditkarte?	1403460	👔 ¿Tiene una tarjeta de crédito?
 659977	Hast du eine Kreditkarte?	660292	¿Tienes una tarjeta de crédito?
 660027	Vermutlich wird er nicht kommen	633251	Él probablemente no vendrá
 660027	Vermutlich wird er nicht kommen	723753	Probablemente no vendrá
@@ -8565,7 +8600,6 @@
 660232	Nicht noch einmal!	1036132	¡Otra vez no!
 660295	Es wird bewölkt	3118199	Se está nublando
 660326	Ist das eine Fledermaus?	506782	¿Eso es un murciélago?
-660458	Haben Sie Ihr Zimmer geputzt?	1292041	¿Ha limpiado su habitación?
 660460	Habt ihr euer Zimmer aufgeräumt?	867052	¿Habéis ordenado vuestra habitación?
 660543	Er hat ihn getötet	504510	Él lo mató
 660543	Er hat ihn getötet	743088	Él le mató
@@ -8593,14 +8627,13 @@
 661937	Ich habe dich gefunden	2176876	Te encontré
 661939	Iss, was du willst	995036	Come lo que quieras
 661939	Iss, was du willst	1437149	Come lo que quieres
-661943	Essen Sie, was Sie wollen	1122724	Coma lo que usted quiera
 661952	Personal Computer sind sehr nützlich	1010824	Los ordenadores personales son muy útiles
 661969	Ich mag Science-Fiction lieber	762117	Me gusta más la ciencia ficción
 662050	Bach und Händel waren Zeitgenossen	11943362	Bach y Handel fueron contemporáneos
 662062	Es gab keine sichtbaren Gefahren	1883075	No había peligros aparentes
 662063	Ich liebe Pizza	933310	Me encanta la pizza
 662075	Heute ist Sonnabend	661607	Hoy es sábado
-662119	Gehen Sie schlafen!	1079802	¡Váyanse a dormir!
+662119	👔 Gehen Sie schlafen!	1079802	👔 ¡Váyanse a dormir!
 662157	Wirf nichts auf den Boden!	434669	No tires nada al suelo
 662169	Ich bin Japanerin	723563	Soy japonesa
 662177	Nur hier die Unterschrift	661791	Sólo firma aquí
@@ -8630,8 +8663,8 @@
 662244	Welche ist meine?	659664	¿Cuál es la mía?
 662245	Welcher ist meiner?	659663	¿Cuál es el mío?
 662245	Welcher ist meiner?	659664	¿Cuál es la mía?
-662246	Warum sind Sie beleidigt?	659632	¿Por qué está enfadado?
-662247	Warum sind Sie eingeschnappt?	659632	¿Por qué está enfadado?
+662246	👔 Warum sind Sie beleidigt?	659632	👔 ¿Por qué está enfadado?
+662247	👔 Warum sind Sie eingeschnappt?	659632	👔 ¿Por qué está enfadado?
 662248	Warum ist er eingeschnappt?	659632	¿Por qué está enfadado?
 662249	Warum ist er beleidigt?	659632	¿Por qué está enfadado?
 662250	Jenes Messer schneidet gut	659630	Aquel cuchillo corta bien
@@ -8762,8 +8795,6 @@
 670621	Im Fluss schwimmen viele Fische	708464	En el río nadan muchos peces
 670800	Viele Fische schwimmen im Fluss	708464	En el río nadan muchos peces
 671479	Sie erkältete sich oft	2148197	Ella se resfriaba con frecuencia
-671480	Haben Sie ein wenig Milch?	574444	¿Tiene usted algo de leche?
-671480	Haben Sie ein wenig Milch?	5052840	¿Tiene un poco de leche?
 671558	Der Gefangene wurde gestern freigelassen	986715	El prisionero fue liberado ayer
 671760	Ich esse nicht	671757	No estoy comiendo
 671851	Alte Menschen werden früh wach	672117	Los ancianos se levantan pronto
@@ -8891,7 +8922,7 @@
 678584	Wer hat die Tasse zerbrochen?	1086796	¿Quién quebró esa taza?
 678594	Wohin ging er gestern?	1522921	¿Adónde fue ayer?
 678771	Er kam kurz nach Mittag	1982707	Vino poco después del mediodía
-678868	Sie müssen bald anfangen	678866	Usted debe comenzar pronto
+678868	👔 Sie müssen bald anfangen	678866	👔 Usted debe comenzar pronto
 678898	Sie wohnen in dieser Stadt	499734	Ellos viven en esta ciudad
 678901	Sie sind ein Nervenbündel	678900	Son un manojo de nervios
 679050	Rauch nicht zu viel	963182	No fumes demasiado
@@ -8906,11 +8937,10 @@
 679364	Wie viele Sprachen sprichst du?	1574790	¿Cuántas lenguas hablas?
 679364	Wie viele Sprachen sprichst du?	1405277	¿Cuántos idiomas hablas?
 679380	Was hast du gestern gemacht?	725656	¿Qué hiciste ayer?
-679382	Was haben Sie gestern gemacht?	1160448	¿Qué hicieron ustedes ayer?
 679389	Morgen wird es regnen	709227	Mañana va a llover
 679389	Morgen wird es regnen	1507148	Va a llover mañana
 679419	Die Harvard-Universität wurde 1636 gegründet	754322	La universidad de Harvard fue fundada en 1636
-679435	Haben Sie japanische Zeitungen?	2137054	¿Tiene periódicos japoneses?
+679435	👔 Haben Sie japanische Zeitungen?	2137054	👔 ¿Tiene periódicos japoneses?
 679693	Er durchsegelte die Sieben Meere	774409	Él navegó por los siete mares
 679703	Ich wollte dich nicht beunruhigen	623896	No quise alarmarte
 679705	Ich war ganz Ohr	1075098	Era todo oídos
@@ -9006,7 +9036,6 @@
 688482	Wer zum Teufel war das?	866128	¿Quién diablos era ese?
 688487	Ich werde ein Buch lesen	1766479	Leeré un libro
 688487	Ich werde ein Buch lesen	1766481	Estaré leyendo un libro
-689040	Geben Sie mir etwas Geld	5033556	Deme un poco de dinero
 689085	Er ist klüger als ich	2055297	Es más inteligente que yo
 689160	Deine Krawatte sieht gut aus	1503503	Tu corbata se ve bien
 689207	Du kannst mich duzen	911900	Puedes tutearme
@@ -9016,7 +9045,7 @@
 689421	Sie wartete vor dem Gebäude	1743513	Ella estaba esperando en frente del edificio
 689506	Ich will nicht allein gehen	722356	No quiero ir solo
 689506	Ich will nicht allein gehen	722357	No quiero ir sola
-689512	Wann trinken Sie Kaffee?	687507	¿Usted cuándo bebe café?
+689512	👔 Wann trinken Sie Kaffee?	687507	👔 ¿Usted cuándo bebe café?
 689515	Hm, vielleicht!	1585291	¡Hm, quizá!
 689648	Pass auf, was du tust!	1032758	¡Ten cuidado con lo que estás haciendo!
 689712	Gibst du mir den Schlüssel?	920985	¿Me das las llaves?
@@ -9069,7 +9098,7 @@
 693391	Wo arbeitet er?	1827578	¿Dónde trabaja él?
 693408	Mehl wird aus Weizen gemacht	1147930	La harina se hace con trigo
 693473	Ich möchte Kimbab essen	1827586	Quiero comer gimbap
-693474	Haben Sie eine Krankenversicherung?	952754	¿Tiene seguro médico?
+693474	👔 Haben Sie eine Krankenversicherung?	952754	👔 ¿Tiene seguro médico?
 693510	Ich möchte es sehen	524922	Me gustaría verlo
 693510	Ich möchte es sehen	579813	Me gustaría verla
 693557	Ich versuche, Geld zu sparen	1307203	Intento ahorrar dinero
@@ -9084,7 +9113,7 @@
 693823	Italien ist eine Halbinsel	693826	Italia es una península
 693857	Manuel startete den Wagen	768687	Manuel arrancó el coche
 693860	Hast du etwas zu verzollen?	1827619	¿Tienes algo que declarar?
-693864	Öffnen Sie den Koffer	693866	Abra su maleta
+693864	👔 Öffnen Sie den Koffer	693866	👔 Abra su maleta
 693873	Ich brauche ein Messer	864399	Necesito un cuchillo
 693957	Jemand hat meine Tasche gestohlen	693955	Alguien me robó mi bolsa
 694094	Niemand wird uns aufhalten	1827618	Nadie nos retendrá
@@ -9212,7 +9241,6 @@
 700367	Was für eine schöne Nacht!	1302189	¡Qué hermosa noche!
 700372	Wie sind die Bedingungen?	1278093	¿Cuáles son las condiciones?
 700374	Mag sie Apfelsinen?	534048	¿Le gustan las naranjas?
-700501	Vielen Dank für Ihre Antwort	2471937	Muchas gracias por su respuesta
 700509	Wir haben nichts zu verlieren	1065150	No tenemos nada que perder
 700619	Wie viele Mützen besitzt du?	1836082	¿Cuántas gorras tienes?
 700641	Wo sind die Jungen?	671740	¿Dónde están los chicos?
@@ -9275,7 +9303,7 @@
 703750	Er ist Schweizer	1248470	Él es suizo
 703766	Ich habe 2 Brüder	574235	Tengo dos hermanos
 703774	Kinder gehen morgens zur Schule	462649	Los niños van a la escuela por la mañana
-703779	Wo wohnen Sie?	9035999	¿Usted dónde vive?
+703779	👔 Wo wohnen Sie?	9035999	👔 ¿Usted dónde vive?
 703807	Sie ähnelt stark ihrer Mutter	661480	Ella se parece mucho a su madre
 703807	Sie ähnelt stark ihrer Mutter	738767	Se parece mucho a su madre
 703849	Sie hat eine angenehme Stimme	1745624	Ella tiene una agradable voz
@@ -9395,7 +9423,6 @@
 712280	Du verschwendest deine Zeit	1072535	Estás perdiendo el tiempo
 712281	Sie studieren moderne Literatur	1266818	Estudian literatura moderna
 712293	Er ist langsam aufgestanden	2746900	Se levantó despacio
-712300	Es freut mich Sie kennenzulernen	615651	Encantado de conocerle
 712305	Ich habe ihn gefragt	1650270	Yo le pregunté
 712317	Wer hat gegessen?	1446405	¿Quién comió?
 712320	Ist hier jemand?	1061016	¿Hay alguien aquí?
