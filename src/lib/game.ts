@@ -469,7 +469,7 @@ export function sendMonsterUpdate(
     pendingMonsterUpdates.length = 0;
 
     session.onFireXp = getOnFireBonusXp(session);
-    const timeBonus = getTimeOfDayBonus(session.xp + session.onFireXp, now);
+    const timeBonus = getTimeOfDayBonus(session.xp, now);
     const totalXp = session.xp + session.onFireXp + (timeBonus?.xp ?? 0);
 
     const update = {
