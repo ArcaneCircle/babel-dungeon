@@ -6,7 +6,7 @@ let meaningToSentences = new Map<string, Set<string>>();
 
 export type TextMarker = "feminine" | "masculine" | "formal";
 
-const markerPattern = /^(♀︎|♀|♂︎|♂|👔)\s*/u;
+const markerPattern = /^(♀|♂|👔)\s*/u;
 
 export function parseTextMarker(value: string): {
   text: string;

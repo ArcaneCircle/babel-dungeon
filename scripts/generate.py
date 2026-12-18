@@ -1,36 +1,47 @@
 #!/usr/bin/env python3
 import json
 import os
+import re
 import sys
 
 
+TEXT_MARKER = re.compile(r"^(?:♀|♂|👔)\s*")
+
+
+def sort_text(sentence: str) -> str:
+    return TEXT_MARKER.sub("", sentence, count=1)
+
+
 def sort(sentences: dict[str, int]) -> list[int, str]:
-    return sorted((s[1], s[0]) for s in sentences.items())
+    return sorted(
+        ((sentence_id, sentence) for sentence, sentence_id in sentences.items()),
+        key=lambda item: (item[0], sort_text(item[1])),
+    )
 
 
 def sort0(pair: tuple[int, str]) -> int:
-    words_count = len(pair[1].split())
+    words_count = len(sort_text(pair[1]).split())
     if words_count <= 2:
         return 1
     return words_count
 
 
 def sort1(pair: tuple[int, str]) -> int:
-    words_count = len(pair[1].split())
+    words_count = len(sort_text(pair[1]).split())
     if words_count <= 3:
         return 1
     return words_count
 
 
 def sort2(pair: tuple[int, str]) -> int:
-    words_count = len(pair[1].split())
+    words_count = len(sort_text(pair[1]).split())
     if words_count <= 5:
         return 1
     return words_count
 
 
 def sort3(pair: tuple[int, str]) -> int:
-    words_count = len(pair[1].split())
+    words_count = len(sort_text(pair[1]).split())
     if words_count <= 5:
         return 1
     if words_count <= 10:
